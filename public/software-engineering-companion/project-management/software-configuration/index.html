@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html class="no-js" lang="en">
+<head><script src="/livereload.js?mindelay=10&amp;v=2&amp;port=1313&amp;path=livereload" data-no-instant defer></script>
+	<meta charset="UTF-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1">
+	<title>Software Configuration - António Rito Silva</title>
+	<script>(function(d,e){d[e]=d[e].replace("no-js","js");})(document.documentElement,"className");</script>
+	<meta name="description" content="">
+	<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+	<link rel="dns-prefetch" href="//fonts.googleapis.com">
+	<link rel="dns-prefetch" href="//fonts.gstatic.com">
+	<link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Open+Sans:400,400i,700">
+
+	<link rel="stylesheet" href="/css/style.css">
+	<link rel="stylesheet" href="/css/custom.css">
+
+	<link rel="shortcut icon" href="/favicon.ico">
+		
+</head>
+<body class="body">
+	<div class="container container--outer">
+		<header class="header">
+	<div class="container header__container">
+		
+	<div class="logo">
+		<a class="logo__link" href="/" title="António Rito Silva" rel="home">
+			<div class="logo__item logo__text">
+					<div class="logo__title">António Rito Silva</div>
+					
+				</div>
+		</a>
+	</div>
+		<div class="divider"></div>
+	</div>
+</header>
+		<div class="wrapper flex">
+			<div class="primary">
+			
+<main class="main" role="main">
+	<article class="post">
+		<header class="post__header">
+			<div class="post__parent" style="margin-bottom: 0.5rem; font-size: 0.9rem;">
+				<a href="/software-engineering-companion/project-management/">&larr; Project Management</a>
+			</div>
+			<h1 class="post__title">Software Configuration</h1>
+			<div class="post__meta meta">
+<div class="meta__item-datetime meta__item">
+	<svg class="meta__icon icon icon-time" width="16" height="14" viewBox="0 0 30 28"><path d="M15 0a14 14 0 1 1 0 28 1 1 0 0 1 0-28m0 3a3 3 0 1 0 0 22 3 3 0 0 0 0-22m1 4h-2v8.4l6.8 4.4L22 18l-6-3.8z"/></svg><time class="meta__text" datetime="2015-11-30T00:00:00Z">November 30, 2015</time></div><div class="meta__item-git meta__item">
+  <a class="meta__link" href="https://github.com/antonioritosilva/antonioritosilva.github.io/commits/main/content/software-engineering-companion/project-management/software-configuration/index.md" target="_blank" rel="noopener">
+    View revision history &amp; diffs
+  </a>
+</div></div>
+		</header>
+		<div class="content post__content clearfix">
+			<div style="position: relative; padding-bottom: 56.25%; height: 0; overflow: hidden;">
+			<iframe allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share; fullscreen" loading="eager" referrerpolicy="strict-origin-when-cross-origin" src="https://www.youtube.com/embed/uR0KStEkS30?autoplay=0&amp;controls=1&amp;end=0&amp;loop=0&amp;mute=0&amp;start=0" style="position: absolute; top: 0; left: 0; width: 100%; height: 100%; border:0;" title="YouTube video"></iframe>
+		</div>
+
+<p>The simultaneous change of code by different developers may cause conflicts when developers change the same files, or develop their code, on top of an outdated version of the source code. These are typical transactional conflicts between reads and writes, which occurs in the context of long duration transactions. On the one hand, developers need to work in isolation in their code for a long period, inhibiting the access to their code. On the other hand, developers need to work on top of each other&rsquo;s contributions. Software configuration manages the need for Isolation and Collaboration in a Software Code Base.</p>
+<p>Today, the flexibility of distributed software configuration systems, that simplify the management of different shared repositories, brought the need to have a disciplined management of codelines, but already in 2002 Steve Berczuk and Brad Appleton defined the principles of <a href="http://www.scmpatterns.com/book/">Software Configuration Management</a><a href="/books/index.php/Project_Management#cite_note-1">[1]</a> on top two conflicting forces that drive software configuration, Stability and Progress of a Codeline.</p>
+<p><a href="http://git-scm.com/">Git</a> is probably the most used software configuration tool. It adds to the concepts defined by Berczuk and Appleton, the possibility of allowing versioning to occur locally, <a href="/books/index.php?title=Local_Versioning_in_Git&amp;action=edit&amp;redlink=1" title="Local Versioning in Git (page does not exist)">Local Versioning in Git</a>.</p>
+<p><a href="https://www.atlassian.com/git/tutorials/comparing-workflows/gitflow-workflow">GitFlow</a> and the <a href="http://nvie.com/posts/a-successful-git-branching-model/">Git Branching Model</a> applies the principles of stability and progress to the Git world.</p>
+<h4 id="isolation-and-collaboration-in-a-software-code-base">Isolation and Collaboration in a Software Code Base</h4>
+<p>Every new piece of code is written on top of existing code that developers need to read in order to contribute to the code base. For that reason, the code base cannot change while a developer is coding, because the contribution should be consistent with a particular view of the code. This property of isolation is required by the development team when interacting with the project code base. At the same time, besides isolation, the code base should be the place where developers collaborate by submitting their code and using others contributions. This property of collaboration allows developers work to progress on top of the most recently produced code.</p>
+<p><a href="http://en.wikipedia.org/wiki/Software_configuration_management">Software configuration management systems</a> support the interaction between developers in the context of a code base. They define two kinds of repositories. A local repository where a developer changes the code base, and, one, or more, shared repositories, where developers commit the changes they have done in theirs local repositories and obtain the contributions from their colleagues. Local repositories support the property of isolation and shared repositories the property of collaboration.</p>
+<p>Software configuration is responsible to guarantee the consistency of the code base when two developers simultaneously change the same file in their local repositories and commit them to a shared repository. To do so, software configuration systems enforce a transactional behaviour by serializing the commits to the shared repository. Every commit to the shared repository is stored as a version of the software artefact, and it points to the version it was built on. In case of a conflict, the two versions in conflict cannot be serialized because they contains different variations of the same file. Therefore, it is necessary to create a new version of the file that integrates the differences. To do so, the last user to commit needs to merge the most recent version in the shared repository with her local repository in order to preserve the history of changes. Note that in the case of conflict, from the perspective of the shared repository, the last commit occurs after all the other commits. A versioned code base is called a codeline.</p>
+<p>The difference between the transactional behavior of configuration management systems, long transactions, and the transactional behavior of operational systems, short transactions, is that it is not possible to have an optimistic policy, and abort the conflicting transactions, because we cannot loose several hours of work, nor a pessimistic policy, by avoiding developers to work simultaneously in the same files, because it would impede developers to work. The transactional behaviour of software configuration systems fits into the class of <a href="http://en.wikipedia.org/wiki/Long-running_transaction">long-running transactions</a>.</p>
+<p>Today, some models of software configuration, e.g. <a href="http://git-scm.com/">Git</a>, allow versioning in the local repository, allowing developers to preserve the history of their local changes to code. Previously, to preserve the history of their local changes, developers were compelled to commit intermediate changes to the shared repository. By using software configuration systems with local versioning support it is possible to have the different granularities of commit, developer work granularity at the local repositories, and project work granularity at the shared repositories. Modern software configuration systems also simplified the creation and management of shared repositories, which has a large impact on the development of software, see Stability and Progress of a Codeline.</p>
+<p>Fortunately, the burden of resolving conflicts by merging files is minimized because the code base is large and project managers tend to carefully assign developers to work in different parts of the code base.</p>
+<h4 id="stability-and-progress-of-a-codeline">Stability and Progress of a Codeline</h4>
+<p>Software configuration systems promote the collaboration among developers. They are invited to commit to the codeline often and to checkout the most recent code. However, it is necessary to define the level of quality of the codeline, to avoid that low quality commits disrupt other programmers work. Obviously, code that does not compile should not be committed but this criteria may be too weak. Suppose for instance that most of the tests does not pass after the commit. Therefore, any codeline should have a policy that defines the quality criteria, which is enforced by a set of tests.</p>
+<p>The two forces that the policy has to balance are stability and progress. A stable codeline should pass most of the tests which means that developers will have to test their commits more thoroughly. This results in a codeline where the code is only shared when is stable, which reduces the collaboration. On the other hand, a codeline policy promoting progress fosters frequent, lower quality, commits to the codeline in order to allow developers to integrate with the most recent versions of code.</p>
+<p>The active mainline is the codeline where progress is the predominant force. However, during the project lifetime it may need to be changed. One such situation occurs when it is necessary to release a version of the system. In this case, it is necessary to reduce number of new functionalities being implemented and increase the debugging activities. Therefore, the mainline will tend to become more stable. However, if only a small part of the team is necessary to prepare the release, the other developer cannot implement new functionalities and, if they do, they cannot commit them to the mainline.</p>
+<p>The creation of several codelines in a project, usually referred as branches, allows the coexistence of progress and stability. In the situation above can be created a new codline where the tasks of preparation to release occur, while the rest of the team can continue committing to the mainline where the progress policy is supported.</p>
+<p>There are situations when a new codeline is created to have more progress than in the mainline. This occurs when it is necessary to do a disruptive change to the code, for instance an architectural refactoring, which introduces a large amount of bugs into the code. In this case the new codeline supports a higher level of progress. However, the creation of disruptive codelines should be done carefully because it may be hard to merge them back into the mainline.</p>
+
+		</div>
+	</article>
+</main>
+
+
+
+
+			</div>
+			<aside class="sidebar"><div class="widget-search widget">
+	<form class="widget-search__form" role="search" method="get" action="https://google.com/search">
+		<input class="widget-search__field" type="search" placeholder="Search…" value="" name="q" aria-label="Search…">
+		<input class="widget-search__submit" type="submit" value="Search">
+		<input type="hidden" name="sitesearch" value="http://localhost:1313/">
+	</form>
+</div>
+</aside>
+		</div>
+		
+	</div>
+<script async defer src="/js/menu.js"></script>
+</body>
+</html>

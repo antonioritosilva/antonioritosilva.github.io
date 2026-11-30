@@ -1,15 +1,23 @@
 baseURL = "https://antonioritosilva.github.io/"
-languageCode = "en-us"
+locale = "en-us"
 title = "António Rito Silva"
-theme = "hugo-book"
+theme = "mainroad"
 enableGitInfo = true
 
-[caches]
-  [caches.images]
-    dir = ":cacheDir/images"
+[Params]
+  subtitle = ""
+  description = "Companion, Livros e Blogs"
+  copyright = "António Rito Silva"
+  highlightColor = "#007acc"
+  post_meta = ["date", "git"]
+  readmore = false
+  customCSS = ["css/custom.css"]
 
-[params]
-  BookSection = "*"
-  BookRepo = "https://github.com/antonioritosilva/antonioritosilva.github.io"
-  BookEditPath = "commits/main/content"
-  BookDateFormat = "January 2, 2006"
+[Params.sidebar]
+  home = "right"
+  list = "right"
+  single = "right"
+  widgets = ["search"]
+
+[Params.widgets]
+  recent_num = 5

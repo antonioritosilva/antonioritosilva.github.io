@@ -3,7 +3,9 @@ title: "Companion, Livros e Blogs"
 date: 2015-11-28
 ---
 
-- #### [A Software Engineering Companion](https://antonioritosilva.org//software-engineering-companion/) (in progress)
+### Companion, Livros e Blogs
+
+- #### [A Software Engineering Companion](/software-engineering-companion/) (in progress)
     
 - #### [Livros](http://www.amazon.co.uk/Ant%C3%B3nio-Rito-Silva/e/B00FISJDNO)
     
@@ -13,15 +15,15 @@ date: 2015-11-28
         
     - ##### [Areia](http://www.amazon.co.uk/Areia-Ant%C3%B3nio-Rito-Silva/dp/1497426529) (2014)
         
-    - ##### [da Memória da Areia dos Bichos](https://antonioritosilva.org/da-memoria-da-areia-dos-bichos/) (2015)
+    - ##### [da Memória da Areia dos Bichos](/da-memoria-da-areia-dos-bichos/) (2015)
         
-    - ##### [25 de abril sempre](https://antonioritosilva.org/25abrilsempre/) (2024)
+    - ##### [25 de abril sempre](/25abrilsempre/) (2024)
         
-    - ##### [O Amor é um Mistério de Eufrates 3200 A.C.](https://antonioritosilva.org/o-amor-e-um-misterio-de-eufrates-3200-a-c/) (2026)
+    - ##### [O Amor é um Mistério de Eufrates 3200 A.C.](/o-amor-e-um-misterio-de-eufrates-3200-a-c/) (2026)
         
-    - ##### [Canções da Inocência](https://antonioritosilva.org/cancoes-da-inocencia/) (2022- )
+    - ##### [Canções da Inocência](/cancoes-da-inocencia/) (2022- )
         
-    - ##### [Histórias para Crianças](https://antonioritosilva.org/historias-para-criancas/) (2023- )
+    - ##### [Histórias para Crianças](/historias-para-criancas/) (2023- )
         
 
 - #### Blogs

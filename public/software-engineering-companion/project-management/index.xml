@@ -1,0 +1,59 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+	<channel>
+		<title>Project Management on António Rito Silva</title>
+		<link>http://localhost:1313/software-engineering-companion/project-management/</link>
+		<description>Recent content in Project Management on António Rito Silva</description>
+		<generator>Hugo</generator>
+		<language>en-us</language>
+		
+		
+		
+		
+			<lastBuildDate>Mon, 30 Nov 2015 00:00:00 +0000</lastBuildDate>
+		
+			<atom:link href="http://localhost:1313/software-engineering-companion/project-management/index.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title>Common Language</title>
+				<link>http://localhost:1313/software-engineering-companion/project-management/common-language/</link>
+				<pubDate>Mon, 30 Nov 2015 00:00:00 +0000</pubDate>
+				<guid>http://localhost:1313/software-engineering-companion/project-management/common-language/</guid>
+				<description>&lt;p&gt;A Common Language enhances the quality of the communication among the team members by standardizing the information flowing through the communication channels.&lt;/p&gt;&#xA;&lt;p&gt;The need for a common language is pervasive to all steps of software development. The team members need to master the different languages that are used along the development process. Some of these languages are closer to the client while other are closer to the computer, and so, more formal.&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>Planning and Estimation</title>
+				<link>http://localhost:1313/software-engineering-companion/project-management/planning-and-estimation/</link>
+				<pubDate>Mon, 30 Nov 2015 00:00:00 +0000</pubDate>
+				<guid>http://localhost:1313/software-engineering-companion/project-management/planning-and-estimation/</guid>
+				<description>&lt;div style=&#34;position: relative; padding-bottom: 56.25%; height: 0; overflow: hidden;&#34;&gt;&#xA;&#x9;&#x9;&#x9;&lt;iframe allow=&#34;accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share; fullscreen&#34; loading=&#34;eager&#34; referrerpolicy=&#34;strict-origin-when-cross-origin&#34; src=&#34;https://www.youtube.com/embed/j_Z4Ub32qsE?autoplay=0&amp;amp;controls=1&amp;amp;end=0&amp;amp;loop=0&amp;amp;mute=0&amp;amp;start=0&#34; style=&#34;position: absolute; top: 0; left: 0; width: 100%; height: 100%; border:0;&#34; title=&#34;YouTube video&#34;&gt;&lt;/iframe&gt;&#xA;&#x9;&#x9;&lt;/div&gt;&#xA;&#xA;&lt;p&gt;It is necessary to have a plan to do something, though there is a rule all plans should follow: &lt;em&gt;Begin at the beginning, and go on till you come to the end: then stop[1].&lt;/em&gt; In other words, the plan serves the engineer and not the opposite.&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>SCRUM</title>
+				<link>http://localhost:1313/software-engineering-companion/project-management/scrum/</link>
+				<pubDate>Mon, 30 Nov 2015 00:00:00 +0000</pubDate>
+				<guid>http://localhost:1313/software-engineering-companion/project-management/scrum/</guid>
+				<description>&lt;div style=&#34;position: relative; padding-bottom: 56.25%; height: 0; overflow: hidden;&#34;&gt;&#xA;&#x9;&#x9;&#x9;&lt;iframe allow=&#34;accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share; fullscreen&#34; loading=&#34;eager&#34; referrerpolicy=&#34;strict-origin-when-cross-origin&#34; src=&#34;https://www.youtube.com/embed/hCM_AMgJufQ?autoplay=0&amp;amp;controls=1&amp;amp;end=0&amp;amp;loop=0&amp;amp;mute=0&amp;amp;start=0&#34; style=&#34;position: absolute; top: 0; left: 0; width: 100%; height: 100%; border:0;&#34; title=&#34;YouTube video&#34;&gt;&lt;/iframe&gt;&#xA;&#x9;&#x9;&lt;/div&gt;&#xA;&#xA;&lt;p&gt;&lt;a href=&#34;http://en.wikipedia.org/wiki/Scrum_%28software_development%29&#34;&gt;Scrum&lt;/a&gt; is probably the most used agile software development management approach. It was developed by Ken Schwaber and Jeff Sutherland which maintain a &lt;a href=&#34;http://www.scrumguides.org/docs/scrumguide/v1/Scrum-Guide-US.pdf&#34;&gt;Scrum Guide&lt;/a&gt;.&lt;/p&gt;&#xA;&lt;p&gt;Contrarily to the plan-driven approaches, where the plan aims to foresee and control what is going to happen during the whole project, Scrum defines incremental iterations of 2-4 weeks, called sprints, where an increment of functionality is developed and delivered to the client. This allows short feedback cycles where after each sprint both the team and the client reassess themselves. The team reassess their performance, the amount of functionality they were able to produce during the sprint, called the team velocity, and use it as yesterday&amp;rsquo;s weather for next sprint planning. On the other hand, the client reassess his priorities, whether there are changes in the requirements and in the business priorities. The client&amp;rsquo;s reassessment drives the selection of which functionality will be implemented in the next sprint, which is called the sprint backlog.&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>Software Configuration</title>
+				<link>http://localhost:1313/software-engineering-companion/project-management/software-configuration/</link>
+				<pubDate>Mon, 30 Nov 2015 00:00:00 +0000</pubDate>
+				<guid>http://localhost:1313/software-engineering-companion/project-management/software-configuration/</guid>
+				<description>&lt;div style=&#34;position: relative; padding-bottom: 56.25%; height: 0; overflow: hidden;&#34;&gt;&#xA;&#x9;&#x9;&#x9;&lt;iframe allow=&#34;accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share; fullscreen&#34; loading=&#34;eager&#34; referrerpolicy=&#34;strict-origin-when-cross-origin&#34; src=&#34;https://www.youtube.com/embed/uR0KStEkS30?autoplay=0&amp;amp;controls=1&amp;amp;end=0&amp;amp;loop=0&amp;amp;mute=0&amp;amp;start=0&#34; style=&#34;position: absolute; top: 0; left: 0; width: 100%; height: 100%; border:0;&#34; title=&#34;YouTube video&#34;&gt;&lt;/iframe&gt;&#xA;&#x9;&#x9;&lt;/div&gt;&#xA;&#xA;&lt;p&gt;The simultaneous change of code by different developers may cause conflicts when developers change the same files, or develop their code, on top of an outdated version of the source code. These are typical transactional conflicts between reads and writes, which occurs in the context of long duration transactions. On the one hand, developers need to work in isolation in their code for a long period, inhibiting the access to their code. On the other hand, developers need to work on top of each other&amp;rsquo;s contributions. Software configuration manages the need for Isolation and Collaboration in a Software Code Base.&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>System Build</title>
+				<link>http://localhost:1313/software-engineering-companion/project-management/system-build/</link>
+				<pubDate>Mon, 30 Nov 2015 00:00:00 +0000</pubDate>
+				<guid>http://localhost:1313/software-engineering-companion/project-management/system-build/</guid>
+				<description>&lt;p&gt;&lt;a href=&#34;https://www.youtube.com/watch?v=cdnTf74i&#34;&gt;https://www.youtube.com/watch?v=cdnTf74i&lt;/a&gt;_E4&lt;/p&gt;&#xA;&lt;p&gt;The transformation of source code into execution code can either occur during development, because it is necessary to run the code to be tested, or during deployment, because a release is ready to go to production. The transformations consist of repetitive tasks with some levels of complexity, due to the number of variations usually associated with a build of a software artefact, &lt;a href=&#34;http://localhost:1313/books/index.php/Variations_in_the_Build_of_Software_Artefacts&#34; title=&#34;Variations in the Build of Software Artefacts&#34;&gt;Variations in the Build of Software Artefacts&lt;/a&gt;. Therefore, it helps to automate the build process it in order to reduce errors and optimize the development.&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>Team Organization</title>
+				<link>http://localhost:1313/software-engineering-companion/project-management/team-organization/</link>
+				<pubDate>Mon, 30 Nov 2015 00:00:00 +0000</pubDate>
+				<guid>http://localhost:1313/software-engineering-companion/project-management/team-organization/</guid>
+				<description>&lt;p&gt;The Team Organization defines how to group people in a software development organization, by taking into account their skills and competences, as well as the organization&amp;rsquo;s needs. It also defines the communication channels, their number and the type and amount of flowing information. The goal can be defined as the definition of cohesive groups with high internal communication and low inter-group communication. Actually, an analogy with the goal of good modularity (&lt;a href=&#34;http://localhost:1313/software-engineering-companion/software-design/&#34; title=&#34;Software Design&#34;&gt;Software Design&lt;/a&gt;).&lt;/p&gt;</description>
+			</item>
+	</channel>
+</rss>

@@ -1,0 +1,49 @@
+@import url('https://fonts.googleapis.com/css2?family=Merriweather:ital,wght@0,400;0,700;1,400&family=Montserrat:wght@700&display=swap');
+
+body {
+  font-family: 'Merriweather', Georgia, serif;
+  color: #1a1a1a;
+}
+
+h1, h2, h3, h4, .logo__title, .menu__link {
+  font-family: 'Montserrat', -apple-system, sans-serif;
+  font-weight: 700;
+}
+
+.content a {
+  color: #007acc;
+  text-decoration: underline;
+  font-weight: 700;
+}
+
+.content a:hover {
+  color: #686868;
+}
+
+.content pre {
+  white-space: pre-wrap;
+  word-wrap: break-word;
+  font-family: 'Merriweather', Georgia, serif;
+  background-color: #ffffff;
+  border: 1px solid #d1d1d1;
+  padding: 1.25rem;
+  line-height: 1.75;
+}
+
+.content img {
+  display: block;
+  margin: 0 auto 1.5rem auto;
+  max-width: 100%;
+  height: auto;
+}
+
+.content iframe[src*="youtube.com"] {
+  max-width: 100%;
+  aspect-ratio: 16 / 9;
+  height: auto;
+}
+
+.content div:has(> iframe[src*="youtube.com"]),
+.content iframe[src*="youtube.com"] {
+  margin-bottom: 1.5rem;
+}
