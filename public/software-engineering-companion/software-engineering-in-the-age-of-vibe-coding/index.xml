@@ -1,0 +1,80 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+	<channel>
+		<title>Software Engineering in the Age of Vibe Coding on António Rito Silva</title>
+		<link>http://localhost:1313/software-engineering-companion/software-engineering-in-the-age-of-vibe-coding/</link>
+		<description>Recent content in Software Engineering in the Age of Vibe Coding on António Rito Silva</description>
+		<generator>Hugo</generator>
+		<language>en-us</language>
+		
+		
+		
+		
+			<lastBuildDate>Wed, 01 Apr 2026 00:00:00 +0000</lastBuildDate>
+		
+			<atom:link href="http://localhost:1313/software-engineering-companion/software-engineering-in-the-age-of-vibe-coding/index.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title>Who knows?</title>
+				<link>http://localhost:1313/software-engineering-companion/software-engineering-in-the-age-of-vibe-coding/who-knows/</link>
+				<pubDate>Wed, 01 Apr 2026 00:00:00 +0000</pubDate>
+				<guid>http://localhost:1313/software-engineering-companion/software-engineering-in-the-age-of-vibe-coding/who-knows/</guid>
+				<description>&lt;p&gt;A &lt;a href=&#34;https://martinfowler.com/bliki/FutureOfSoftwareDevelopment.html&#34;&gt;meeting on the future of software engineering&lt;/a&gt; may reflect &lt;a href=&#34;https://annievella.com/posts/finding-comfort-in-the-uncertainty/&#34;&gt;current uncertainties&lt;/a&gt;, but one thing, in my opinion, is clear: while the foundational principles remain as valid as ever, it is their application in practice that is challenged.&lt;/p&gt;&#xA;&lt;p&gt;&lt;a href=&#34;https://www.infoq.com/news/2026/03/agoda-ai-code-bottleneck/&#34;&gt;Software was never about the code&lt;/a&gt;; it was about the principles. Whenever I encounter unused code, I delete it—it is nothing more than unnecessary cognitive debt. I refuse to comment the code to leave it &amp;lsquo;just in case&amp;rsquo; for the future; code is not an asset, it is a liability. Writing code is easy—I can produce plenty in a single afternoon. The value was never in the lines of code itself.&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>And now, Why?</title>
+				<link>http://localhost:1313/software-engineering-companion/software-engineering-in-the-age-of-vibe-coding/and-now-why/</link>
+				<pubDate>Wed, 25 Mar 2026 00:00:00 +0000</pubDate>
+				<guid>http://localhost:1313/software-engineering-companion/software-engineering-in-the-age-of-vibe-coding/and-now-why/</guid>
+				<description>&lt;p&gt;Software architecture acts as the bridge between the problem and solution spaces. It is where critical decisions are made to ensure the design fulfills requirements—specifically systemic qualities such as performance, security, modifiability, and availability.&lt;/p&gt;&#xA;&lt;p&gt;This is not a simple one-to-one mapping, but rather a complex network of interdependent decisions. Every choice has a ripple effect; for instance, a decision to prioritize security may directly impact both availability and usability.&lt;/p&gt;&#xA;&lt;p&gt;Consequently, designing software architecture is an iterative process of balancing trade-offs. Even in simple systems where the architecture follows well-known styles—often already embedded within frameworks—decisions must still be made regarding which framework to select and how to apply it to the specific problem at hand.&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>What is What?</title>
+				<link>http://localhost:1313/software-engineering-companion/software-engineering-in-the-age-of-vibe-coding/what-is-what/</link>
+				<pubDate>Wed, 18 Mar 2026 00:00:00 +0000</pubDate>
+				<guid>http://localhost:1313/software-engineering-companion/software-engineering-in-the-age-of-vibe-coding/what-is-what/</guid>
+				<description>&lt;p&gt;When applying LLMs to the &amp;ldquo;What&amp;rdquo; of software development—the field of requirements engineering—it is essential to define exactly &lt;strong&gt;what is what&lt;/strong&gt;: namely, how LLMs can be utilized across the various facets of requirements.&lt;/p&gt;&#xA;&lt;p&gt;While there are numerous ways to categorize the requirements engineering process, two stages are particularly distinct: &lt;strong&gt;elicitation&lt;/strong&gt; and &lt;strong&gt;specification&lt;/strong&gt;. In the former, the goal is to engage with stakeholders to ensure needs are fully captured. The latter involves analyzing and processing that information into a rigorous specification that defines the system to be developed.&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>To IDE or to LLM?</title>
+				<link>http://localhost:1313/software-engineering-companion/software-engineering-in-the-age-of-vibe-coding/to-ide-or-to-llm/</link>
+				<pubDate>Thu, 12 Mar 2026 00:00:00 +0000</pubDate>
+				<guid>http://localhost:1313/software-engineering-companion/software-engineering-in-the-age-of-vibe-coding/to-ide-or-to-llm/</guid>
+				<description>&lt;p&gt;&lt;strong&gt;Integrated Development Environments (IDEs)&lt;/strong&gt; have long been the primary tools for boosting developer productivity. Recently, however, &lt;strong&gt;Large Language Models (LLMs)&lt;/strong&gt; have also fundamentally shifted how developers work.&lt;/p&gt;&#xA;&lt;p&gt;IDEs consolidate a wide range of functionalities—from syntax support and code generation to validation and verification—in a way that is &lt;strong&gt;deterministic&lt;/strong&gt; and &lt;strong&gt;cost-effective&lt;/strong&gt;. In contrast, LLMs (often integrated into environments via tools like &lt;strong&gt;Antigravity&lt;/strong&gt; or Copilot) provide similar types of support but operate &lt;strong&gt;non-deterministically&lt;/strong&gt; and at a higher computational or token cost.&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>What? Why? How?</title>
+				<link>http://localhost:1313/software-engineering-companion/software-engineering-in-the-age-of-vibe-coding/what-why-how/</link>
+				<pubDate>Fri, 06 Mar 2026 00:00:00 +0000</pubDate>
+				<guid>http://localhost:1313/software-engineering-companion/software-engineering-in-the-age-of-vibe-coding/what-why-how/</guid>
+				<description>&lt;p&gt;In the insightful article &lt;em&gt;&lt;a href=&#34;https://martinfowler.com/articles/exploring-gen-ai/humans-and-agents.html&#34;&gt;Humans and Agents in Software Engineering Loops&lt;/a&gt;&lt;/em&gt;, Kief Morris explores the evolving role of humans within the &amp;lsquo;vibe coding&amp;rsquo; paradigm. In this piece, I will revisit his core concepts through the lens of &lt;strong&gt;What&lt;/strong&gt;, &lt;strong&gt;Why&lt;/strong&gt;, and &lt;strong&gt;How&lt;/strong&gt;.&lt;/p&gt;&#xA;&lt;p&gt;In software development, we distinguish &lt;strong&gt;what&lt;/strong&gt; a system does from &lt;strong&gt;why&lt;/strong&gt; it is designed that way and &lt;strong&gt;how&lt;/strong&gt; it is built. The &amp;lsquo;what&amp;rsquo; encompasses product requirements, the &amp;lsquo;why&amp;rsquo; defines the software architecture, and the &amp;lsquo;how&amp;rsquo; refers to the specific implementation within a programming language and development environment.&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>Software architect, the new software engineer?</title>
+				<link>http://localhost:1313/software-engineering-companion/software-engineering-in-the-age-of-vibe-coding/software-architect-the-new-software-engineer/</link>
+				<pubDate>Wed, 25 Feb 2026 00:00:00 +0000</pubDate>
+				<guid>http://localhost:1313/software-engineering-companion/software-engineering-in-the-age-of-vibe-coding/software-architect-the-new-software-engineer/</guid>
+				<description>&lt;p&gt;Several sources concur that LLMs frequently introduce technical debt into the codebases they help generate. Studies such as &lt;em&gt;&lt;a href=&#34;http://youtube.com/watch?v=b9EbCb5A408&#34;&gt;We Studied 150 Developers Using AI&lt;/a&gt;&lt;/em&gt; argue that LLM-induced debt will likely lead to prohibitively high maintenance costs in the long term.&lt;/p&gt;&#xA;&lt;p&gt;A recent report, &lt;em&gt;&lt;a href=&#34;https://openai.com/index/harness-engineering/&#34;&gt;Harness engineering: leveraging Codex in an agent-first world&lt;/a&gt;&lt;/em&gt;, on the &amp;lsquo;Harness&amp;rsquo; engineering project—a system comprising one million lines of code generated entirely by LLMs within an agent-first framework—illustrates a shift in the developer&amp;rsquo;s role. In this model, engineers focus exclusively on defining the software architecture and ensuring that the AI-generated code strictly conforms to those structural requirements.&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>How does software development powered by LLM-based tools impact the software engineering discipline?</title>
+				<link>http://localhost:1313/software-engineering-companion/software-engineering-in-the-age-of-vibe-coding/how-does-software-development-powered-by-llm-based-tools-impact-the-software-engineering-discipline/</link>
+				<pubDate>Tue, 24 Feb 2026 00:00:00 +0000</pubDate>
+				<guid>http://localhost:1313/software-engineering-companion/software-engineering-in-the-age-of-vibe-coding/how-does-software-development-powered-by-llm-based-tools-impact-the-software-engineering-discipline/</guid>
+				<description>&lt;p&gt;It is not Vibe Coding; it is &lt;a href=&#34;https://martinfowler.com/articles/exploring-gen-ai/sdd-3-tools.html&#34;&gt;&lt;em&gt;Spec-Driven Development&lt;/em&gt;&lt;/a&gt;! In this article, &lt;a href=&#34;https://birgitta.info/&#34;&gt;Birgitta Böckeler&lt;/a&gt; presents three different approaches to a spec-driven LLM-based development:&lt;/p&gt;&#xA;&lt;ul&gt;&#xA;&lt;li&gt;&#xA;&lt;p&gt;Spec-first: the specification is used to generate code, but after the generation, the developer changes the code, and the specification is discarded.&lt;/p&gt;&#xA;&lt;/li&gt;&#xA;&lt;li&gt;&#xA;&lt;p&gt;Spec-anchored: the specification is maintained even after code is generated, for future maintenance and evolution.&lt;/p&gt;&#xA;&lt;/li&gt;&#xA;&lt;li&gt;&#xA;&lt;p&gt;Spec-as-source: the code is the specification, and the development occurs at the specification level only.&lt;/p&gt;&#xA;&lt;/li&gt;&#xA;&lt;/ul&gt;</description>
+			</item>
+			<item>
+				<title>To review or not to review?</title>
+				<link>http://localhost:1313/software-engineering-companion/software-engineering-in-the-age-of-vibe-coding/to-review-or-not-to-review/</link>
+				<pubDate>Tue, 24 Feb 2026 00:00:00 +0000</pubDate>
+				<guid>http://localhost:1313/software-engineering-companion/software-engineering-in-the-age-of-vibe-coding/to-review-or-not-to-review/</guid>
+				<description>&lt;p&gt;In &lt;em&gt;&lt;a href=&#34;https://martinfowler.com/articles/exploring-gen-ai/to-vibe-or-not-vibe.html&#34;&gt;To vibe or not to vibe&lt;/a&gt;,&lt;/em&gt; Birgitta Böckeler explores the factors that influence the decision to trust—or verify—code generated by LLMs.&lt;/p&gt;&#xA;&lt;p&gt;A frequently reported behavior among software developers is the introduction of &lt;strong&gt;technical debt&lt;/strong&gt; when working under pressure. This often stems from the need to prioritize immediate functionality to meet tight deadlines, which ultimately compromises overall code quality.&lt;/p&gt;&#xA;&lt;p&gt;Despite the promised productivity gains—at least in the initial implementation of features—LLMs are unlikely to reduce developer stress. Instead, project managers may respond to increased efficiency by promising more features and agreeing to even tighter deadlines with customers.&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>What does spec-driven LLM-based software development mean?</title>
+				<link>http://localhost:1313/software-engineering-companion/software-engineering-in-the-age-of-vibe-coding/what-does-spec-driven-llm-based-software-development-mean/</link>
+				<pubDate>Tue, 24 Feb 2026 00:00:00 +0000</pubDate>
+				<guid>http://localhost:1313/software-engineering-companion/software-engineering-in-the-age-of-vibe-coding/what-does-spec-driven-llm-based-software-development-mean/</guid>
+				<description>&lt;p&gt;Addy Osmani provides a detailed description of spec-driven LLM-based software development in &lt;a href=&#34;https://addyosmani.com/blog/good-spec/&#34;&gt;&lt;em&gt;How to write a good spec for AI agents&lt;/em&gt;&lt;/a&gt;.&lt;/p&gt;&#xA;&lt;p&gt;This serves as a proposal for a formal programming and specification language designed specifically for LLM-driven software development. Consequently, there is a clear requirement for &lt;strong&gt;rigor and structure&lt;/strong&gt; to minimize ambiguity and ensure the quality of the LLM’s generated responses.&lt;/p&gt;&#xA;&lt;p&gt;The specification covers all the phases of software development:&lt;/p&gt;&#xA;&lt;ul&gt;&#xA;&lt;li&gt;&#xA;&lt;p&gt;&lt;strong&gt;Requirements Engineering:&lt;/strong&gt; The specification defines the features to be implemented using established formats such as &lt;strong&gt;user stories&lt;/strong&gt; and &lt;strong&gt;use cases&lt;/strong&gt;. This ensures the LLM has a clear functional boundary.&lt;/p&gt;&#xA;&lt;/li&gt;&#xA;&lt;li&gt;&#xA;&lt;p&gt;&lt;strong&gt;Software Architecture:&lt;/strong&gt; The LLM must be explicitly provided with the &lt;strong&gt;architectural styles&lt;/strong&gt; and constraints (e.g., Microservices, Layered, Hexagonal) to ensure the generated components fit the broader system design.&lt;/p&gt;&#xA;&lt;/li&gt;&#xA;&lt;li&gt;&#xA;&lt;p&gt;&lt;strong&gt;Software Design:&lt;/strong&gt; Each task should specify the &lt;strong&gt;design patterns&lt;/strong&gt; to be applied. This includes dedicated tasks for &lt;strong&gt;refactoring&lt;/strong&gt; to ensure the code remains clean and maintainable.&lt;/p&gt;&#xA;&lt;/li&gt;&#xA;&lt;li&gt;&#xA;&lt;p&gt;&lt;strong&gt;Software Implementation:&lt;/strong&gt; Every generation task must define the specific &lt;strong&gt;coding standards&lt;/strong&gt; and style guides to follow, ensuring the output is consistent with the existing codebase.&lt;/p&gt;&#xA;&lt;/li&gt;&#xA;&lt;li&gt;&#xA;&lt;p&gt;&lt;strong&gt;Software Testing and Validation:&lt;/strong&gt; Provide rigorous definitions, like invariants, from which the LLM can generate test cases.&lt;/p&gt;&#xA;&lt;/li&gt;&#xA;&lt;li&gt;&#xA;&lt;p&gt;&lt;strong&gt;Project Management:&lt;/strong&gt; Projects should be decomposed into &lt;strong&gt;atomic, concise tasks&lt;/strong&gt;. This minimizes &amp;ldquo;context bloat&amp;rdquo; and keeps the LLM focused on a singular, high-quality goal.&lt;/p&gt;&#xA;&lt;/li&gt;&#xA;&lt;/ul&gt;</description>
+			</item>
+	</channel>
+</rss>

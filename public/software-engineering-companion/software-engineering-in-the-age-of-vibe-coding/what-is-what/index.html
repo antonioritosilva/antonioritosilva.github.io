@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html class="no-js" lang="en">
+<head><script src="/livereload.js?mindelay=10&amp;v=2&amp;port=1313&amp;path=livereload" data-no-instant defer></script>
+	<meta charset="UTF-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1">
+	<title>What is What? - António Rito Silva</title>
+	<script>(function(d,e){d[e]=d[e].replace("no-js","js");})(document.documentElement,"className");</script>
+	<meta name="description" content="">
+	<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+	<link rel="dns-prefetch" href="//fonts.googleapis.com">
+	<link rel="dns-prefetch" href="//fonts.gstatic.com">
+	<link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Open+Sans:400,400i,700">
+
+	<link rel="stylesheet" href="/css/style.css">
+	<link rel="stylesheet" href="/css/custom.css">
+
+	<link rel="shortcut icon" href="/favicon.ico">
+		
+</head>
+<body class="body">
+	<div class="container container--outer">
+		<header class="header">
+	<div class="container header__container">
+		
+	<div class="logo">
+		<a class="logo__link" href="/" title="António Rito Silva" rel="home">
+			<div class="logo__item logo__text">
+					<div class="logo__title">António Rito Silva</div>
+					
+				</div>
+		</a>
+	</div>
+		<div class="divider"></div>
+	</div>
+</header>
+		<div class="wrapper flex">
+			<div class="primary">
+			
+<main class="main" role="main">
+	<article class="post">
+		<header class="post__header">
+			<div class="post__parent" style="margin-bottom: 0.5rem; font-size: 0.9rem;">
+				<a href="/software-engineering-companion/software-engineering-in-the-age-of-vibe-coding/">&larr; Software Engineering in the Age of Vibe Coding</a>
+			</div>
+			<h1 class="post__title">What is What?</h1>
+				<div class="post__meta meta">
+<div class="meta__item-datetime meta__item">
+	<svg class="meta__icon icon icon-time" width="16" height="14" viewBox="0 0 30 28"><path d="M15 0a14 14 0 1 1 0 28 1 1 0 0 1 0-28m0 3a3 3 0 1 0 0 22 3 3 0 0 0 0-22m1 4h-2v8.4l6.8 4.4L22 18l-6-3.8z"/></svg><time class="meta__text" datetime="2026-03-18T00:00:00Z">March 18, 2026</time></div><div class="meta__item-git meta__item">
+  <a class="meta__link" href="https://github.com/antonioritosilva/antonioritosilva.github.io/commits/main/content/software-engineering-companion/software-engineering-in-the-age-of-vibe-coding/what-is-what/index.md" target="_blank" rel="noopener">
+    View revision history &amp; diffs
+  </a>
+</div></div>
+		</header>
+		<div class="content post__content clearfix">
+			<p>When applying LLMs to the &ldquo;What&rdquo; of software development—the field of requirements engineering—it is essential to define exactly <strong>what is what</strong>: namely, how LLMs can be utilized across the various facets of requirements.</p>
+<p>While there are numerous ways to categorize the requirements engineering process, two stages are particularly distinct: <strong>elicitation</strong> and <strong>specification</strong>. In the former, the goal is to engage with stakeholders to ensure needs are fully captured. The latter involves analyzing and processing that information into a rigorous specification that defines the system to be developed.</p>
+<p>During the elicitation phase, it is common practice to identify requirements by analyzing similar or &lsquo;analogous&rsquo; systems. LLMs are particularly valuable here, as they can suggest potential requirements based on their vast internal knowledge of existing software systems. While an LLM may not always provide groundbreaking innovation, it serves as a powerful tool to <strong>enrich the exploratory space</strong>, ensuring that standard features or edge cases from similar domains are not overlooked.</p>
+<p>Regarding specifications, the impact of LLMs may be even more significant. Some suggest that, given a well-defined requirements specification, LLMs can function as automated code generators. However, several critical aspects must be considered to ensure this process is both reliable and maintainable.</p>
+<p>The first challenge concerns the <strong>quality of the specification</strong>. Requirements engineering exists in the liminal space between natural language and the formal languages of implementation. Consequently, achieving a rigorous specification is essential. One established technique is the use of <strong>standardized templates</strong>; by providing these templates to an LLM, the model can help structure requirements more effectively. Furthermore, LLMs can be utilized to <strong>verify consistency</strong>. Even when following a template, requirements often remain rooted in natural language, leaving them prone to ambiguity. LLMs can bridge this gap by identifying contradictions or missing information across the specification.</p>
+<p>Once a complete system specification is established, we arrive at the &lsquo;Holy Grail&rsquo; of LLM software engineering: <strong>Can we &lsquo;vibe code&rsquo; a system based solely on the requirements—the &lsquo;What&rsquo;?</strong> In other words, if the specification is sufficiently rigorous, can the LLM bridge the final gap and generate a fully functional implementation without human intervention in the codebase?</p>
+<p>To fully grasp the problem this question aims to answer, we must clarify that a specification must address two distinct categories: <strong>functional</strong> and <strong>non-functional</strong> requirements. While it is increasingly argued that LLMs can generate code to implement specific functional requirements, that code must still operate within a robust <strong>system architecture</strong>. This architecture is what supports the non-functional requirements—often referred to as <strong>system qualities</strong>—such as scalability, security, and maintainability.</p>
+<p>System qualities are the direct result of deliberate architectural decisions. These decisions serve as the bridge between desired qualities and the software architecture that supports them—representing the essential <strong>&lsquo;Why&rsquo;</strong> of the system.</p>
+<p>This raises a pivotal question: can an LLM generate this &lsquo;Why,&rsquo; effectively bridging the gap between the <strong>&lsquo;What&rsquo;</strong> (requirements) and the <strong>&lsquo;How&rsquo;</strong> (implementation)?</p>
+<p>Key articles on this subject include:</p>
+<ul>
+<li>
+<p><a href="https://arxiv.org/abs/2509.11446">Large Language Models (LLMs) for Requirements Engineering (RE): A Systematic Literature Review</a></p>
+</li>
+<li>
+<p><a href="https://doi.org/10.1007/s00766-025-00450-9">A design science research approach to Large Language Model-Based Agents for Requirements Specification (LLMBA4RS) in low-code applications</a></p>
+</li>
+<li>
+<p><a href="https://doi.org/10.3389/fcomp.2025.1519437">Research directions for using LLM in software requirement engineering: a systematic review</a></p>
+</li>
+</ul>
+
+		</div>
+	</article>
+</main>
+
+
+
+
+			</div>
+			
+		</div>
+		
+	</div>
+<script async defer src="/js/menu.js"></script>
+</body>
+</html>

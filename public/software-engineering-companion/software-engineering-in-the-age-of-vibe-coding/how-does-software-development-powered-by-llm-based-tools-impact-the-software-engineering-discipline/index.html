@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html class="no-js" lang="en">
+<head><script src="/livereload.js?mindelay=10&amp;v=2&amp;port=1313&amp;path=livereload" data-no-instant defer></script>
+	<meta charset="UTF-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1">
+	<title>How does software development powered by LLM-based tools impact the software engineering discipline? - António Rito Silva</title>
+	<script>(function(d,e){d[e]=d[e].replace("no-js","js");})(document.documentElement,"className");</script>
+	<meta name="description" content="">
+	<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+	<link rel="dns-prefetch" href="//fonts.googleapis.com">
+	<link rel="dns-prefetch" href="//fonts.gstatic.com">
+	<link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Open+Sans:400,400i,700">
+
+	<link rel="stylesheet" href="/css/style.css">
+	<link rel="stylesheet" href="/css/custom.css">
+
+	<link rel="shortcut icon" href="/favicon.ico">
+		
+</head>
+<body class="body">
+	<div class="container container--outer">
+		<header class="header">
+	<div class="container header__container">
+		
+	<div class="logo">
+		<a class="logo__link" href="/" title="António Rito Silva" rel="home">
+			<div class="logo__item logo__text">
+					<div class="logo__title">António Rito Silva</div>
+					
+				</div>
+		</a>
+	</div>
+		<div class="divider"></div>
+	</div>
+</header>
+		<div class="wrapper flex">
+			<div class="primary">
+			
+<main class="main" role="main">
+	<article class="post">
+		<header class="post__header">
+			<div class="post__parent" style="margin-bottom: 0.5rem; font-size: 0.9rem;">
+				<a href="/software-engineering-companion/software-engineering-in-the-age-of-vibe-coding/">&larr; Software Engineering in the Age of Vibe Coding</a>
+			</div>
+			<h1 class="post__title">How does software development powered by LLM-based tools impact the software engineering discipline?</h1>
+				<div class="post__meta meta">
+<div class="meta__item-datetime meta__item">
+	<svg class="meta__icon icon icon-time" width="16" height="14" viewBox="0 0 30 28"><path d="M15 0a14 14 0 1 1 0 28 1 1 0 0 1 0-28m0 3a3 3 0 1 0 0 22 3 3 0 0 0 0-22m1 4h-2v8.4l6.8 4.4L22 18l-6-3.8z"/></svg><time class="meta__text" datetime="2026-02-24T00:00:00Z">February 24, 2026</time></div><div class="meta__item-git meta__item">
+  <a class="meta__link" href="https://github.com/antonioritosilva/antonioritosilva.github.io/commits/main/content/software-engineering-companion/software-engineering-in-the-age-of-vibe-coding/how-does-software-development-powered-by-llm-based-tools-impact-the-software-engineering-discipline/index.md" target="_blank" rel="noopener">
+    View revision history &amp; diffs
+  </a>
+</div></div>
+		</header>
+		<div class="content post__content clearfix">
+			<p>It is not Vibe Coding; it is <a href="https://martinfowler.com/articles/exploring-gen-ai/sdd-3-tools.html"><em>Spec-Driven Development</em></a>! In this article, <a href="https://birgitta.info/">Birgitta Böckeler</a> presents three different approaches to a spec-driven LLM-based development:</p>
+<ul>
+<li>
+<p>Spec-first: the specification is used to generate code, but after the generation, the developer changes the code, and the specification is discarded.</p>
+</li>
+<li>
+<p>Spec-anchored: the specification is maintained even after code is generated, for future maintenance and evolution.</p>
+</li>
+<li>
+<p>Spec-as-source: the code is the specification, and the development occurs at the specification level only.</p>
+</li>
+</ul>
+<p>It is debatable whether the last approach, spec-as-source, can be fully applied to software development, where the entire process is conducted at the specification level. Proponents argue that LLMs function as a new high-level language, with code generation acting as a compiler. While this mirrors the claims once made by model-driven and low-code development, a <strong>crucial distinction</strong> remains: compilers are deterministic and certifiable. In contrast, LLM outputs can shift unexpectedly—not only across different versions but even within the same version. Furthermore, despite their successes, low-code tools never replaced traditional development, nor did they succeed in turning business experts into developers. If this new shift succeeds where others failed, it will likely be for reasons this analogy doesn’t capture.</p>
+<p>Different levels of impact occur:</p>
+<ul>
+<li>
+<p>Writing and reviewing code: While <strong>spec-first</strong> and <strong>spec-anchored</strong> approaches reduce the manual coding burden, developers must still review the output to ensure quality. In contrast, the <strong>spec-as-source</strong> model treats the specification as the primary codebase, shifting all writing and review strictly to the specification level.</p>
+</li>
+<li>
+<p>Code robustness: Can generated code truly be trusted? In a <strong>spec-as-source</strong> workflow, the LLM functions as a compiler, theoretically exempting the developer from inspecting the underlying code. However, this raises a critical question: how do we certify that output? While “prompt engineering” is often cited as the solution, it must constantly contend with the inherent <strong>non-determinism</strong> of LLMs.</p>
+</li>
+<li>
+<p>Code quality: Code quality becomes a liability if developers are forced to modify the output post-generation. Some argue that LLMs actually increase the necessity for rigorous code reviews. The initial boost in productivity may be offset by long-term maintenance costs and the <strong>technical debt</strong> introduced by AI. In my experience, when an LLM is tasked with debugging its own output, it often fixes errors by adding layers of “noise” or redundant logic. Consequently, even after the code becomes functional, it typically requires manual refactoring. While an LLM can assist in this refactoring, it still requires close developer supervision to ensure a clean result. This type of behavior is reported in <a href="https://martinfowler.com/articles/exploring-gen-ai/ccmenu-quality.html">Assessing internal quality while coding with an agent</a>.</p>
+</li>
+</ul>
+
+		</div>
+	</article>
+</main>
+
+
+
+
+			</div>
+			
+		</div>
+		
+	</div>
+<script async defer src="/js/menu.js"></script>
+</body>
+</html>

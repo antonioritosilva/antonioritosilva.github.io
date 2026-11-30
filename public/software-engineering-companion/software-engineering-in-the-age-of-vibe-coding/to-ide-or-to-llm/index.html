@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html class="no-js" lang="en">
+<head><script src="/livereload.js?mindelay=10&amp;v=2&amp;port=1313&amp;path=livereload" data-no-instant defer></script>
+	<meta charset="UTF-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1">
+	<title>To IDE or to LLM? - António Rito Silva</title>
+	<script>(function(d,e){d[e]=d[e].replace("no-js","js");})(document.documentElement,"className");</script>
+	<meta name="description" content="">
+	<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+	<link rel="dns-prefetch" href="//fonts.googleapis.com">
+	<link rel="dns-prefetch" href="//fonts.gstatic.com">
+	<link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Open+Sans:400,400i,700">
+
+	<link rel="stylesheet" href="/css/style.css">
+	<link rel="stylesheet" href="/css/custom.css">
+
+	<link rel="shortcut icon" href="/favicon.ico">
+		
+</head>
+<body class="body">
+	<div class="container container--outer">
+		<header class="header">
+	<div class="container header__container">
+		
+	<div class="logo">
+		<a class="logo__link" href="/" title="António Rito Silva" rel="home">
+			<div class="logo__item logo__text">
+					<div class="logo__title">António Rito Silva</div>
+					
+				</div>
+		</a>
+	</div>
+		<div class="divider"></div>
+	</div>
+</header>
+		<div class="wrapper flex">
+			<div class="primary">
+			
+<main class="main" role="main">
+	<article class="post">
+		<header class="post__header">
+			<div class="post__parent" style="margin-bottom: 0.5rem; font-size: 0.9rem;">
+				<a href="/software-engineering-companion/software-engineering-in-the-age-of-vibe-coding/">&larr; Software Engineering in the Age of Vibe Coding</a>
+			</div>
+			<h1 class="post__title">To IDE or to LLM?</h1>
+				<div class="post__meta meta">
+<div class="meta__item-datetime meta__item">
+	<svg class="meta__icon icon icon-time" width="16" height="14" viewBox="0 0 30 28"><path d="M15 0a14 14 0 1 1 0 28 1 1 0 0 1 0-28m0 3a3 3 0 1 0 0 22 3 3 0 0 0 0-22m1 4h-2v8.4l6.8 4.4L22 18l-6-3.8z"/></svg><time class="meta__text" datetime="2026-03-12T00:00:00Z">March 12, 2026</time></div><div class="meta__item-git meta__item">
+  <a class="meta__link" href="https://github.com/antonioritosilva/antonioritosilva.github.io/commits/main/content/software-engineering-companion/software-engineering-in-the-age-of-vibe-coding/to-ide-or-to-llm/index.md" target="_blank" rel="noopener">
+    View revision history &amp; diffs
+  </a>
+</div></div>
+		</header>
+		<div class="content post__content clearfix">
+			<p><strong>Integrated Development Environments (IDEs)</strong> have long been the primary tools for boosting developer productivity. Recently, however, <strong>Large Language Models (LLMs)</strong> have also fundamentally shifted how developers work.</p>
+<p>IDEs consolidate a wide range of functionalities—from syntax support and code generation to validation and verification—in a way that is <strong>deterministic</strong> and <strong>cost-effective</strong>. In contrast, LLMs (often integrated into environments via tools like <strong>Antigravity</strong> or Copilot) provide similar types of support but operate <strong>non-deterministically</strong> and at a higher computational or token cost.</p>
+<p>The choice of which tool to use depends heavily on the specific task. For example, while LLMs are impressive at debugging, they often rely on a <strong>trial-and-error strategy</strong> that can be expensive in terms of tokens and may occasionally produce &ldquo;workaround&rdquo; solutions rather than addressing the root cause. In these instances, I prefer to run the test suite myself and analyze the errors manually. By providing the LLM with the results of my own analysis, I can direct it more accurately toward the final solution.</p>
+<p><strong>Renaming</strong> is a prime example of where an IDE outperforms an LLM in both cost and accuracy; the IDE uses a deterministic understanding of the code&rsquo;s abstract syntax tree to ensure every reference is updated correctly. However, if I identify a specific <strong>structural pattern</strong> that needs to be refactored across multiple similar occurrences, the LLM’s ability to recognize intent often outperforms the rigid rules of an IDE.</p>
+<p>Another critical advantage of LLMs arises when I lack a precise vision for a solution. In these cases, an LLM can generate a <strong>high-level plan</strong> or architectural outline. This helps me think more deeply about the problem and decide whether to let the LLM execute the code or to implement it manually using the IDE’s specialized tools.</p>
+<p>While the distinction between &ldquo;IDE&rdquo; and &ldquo;LLM&rdquo; is increasingly <strong>blurring</strong>—as IDEs natively integrate AI features—this reasoning still applies to which <em>type</em> of feature I choose for a given task.</p>
+<p>In this video series (<a href="https://www.youtube.com/watch?v=hhOimqadk98">Introduction</a>, <a href="https://www.youtube.com/watch?v=CYyurOPc5g4">Cohesion</a>, <a href="https://www.youtube.com/watch?v=tKdd6FgCLEQ">Architecture</a>, <a href="https://www.youtube.com/watch?v=O-43y3b_fwI">Polymorphism</a>, <a href="https://youtu.be/CroUhWl2yBE">Performance</a>), I follow some of these principles using the classic <strong><a href="https://martinfowler.com/articles/refactoring-video-store-js/">Martin Fowler refactoring example</a></strong> (Java version), utilizing <strong>IntelliJ IDEA</strong> alongside <strong>Antigravity</strong>.</p>
+
+		</div>
+	</article>
+</main>
+
+
+
+
+			</div>
+			
+		</div>
+		
+	</div>
+<script async defer src="/js/menu.js"></script>
+</body>
+</html>

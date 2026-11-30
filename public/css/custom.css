@@ -30,20 +30,52 @@ h1, h2, h3, h4, .logo__title, .menu__link {
   line-height: 1.75;
 }
 
-.content img {
+.content div:has(> iframe[src*="youtube.com"]) {
+  width: 100%;
+  max-width: 720px;
+  aspect-ratio: 16 / 9;
+  padding-bottom: 0 !important;
+  height: auto !important;
+  margin: 0 0 1.5rem 0;
+}
+
+.content iframe[src*="youtube.com"] {
+  position: static !important;
+  width: 100% !important;
+  height: 100% !important;
+  aspect-ratio: 16 / 9;
+  display: block;
+}
+
+.post__content img,
+.post__content a img,
+.content img,
+.content a img {
   display: block;
   margin: 0 auto 1.5rem auto;
   max-width: 100%;
-  height: auto;
+  max-height: 550px !important;
+  width: auto !important;
+  height: auto !important;
 }
 
-.content iframe[src*="youtube.com"] {
-  max-width: 100%;
-  aspect-ratio: 16 / 9;
-  height: auto;
+.content p:has(+ ul) {
+  margin-bottom: 0.25rem;
 }
 
-.content div:has(> iframe[src*="youtube.com"]),
-.content iframe[src*="youtube.com"] {
-  margin-bottom: 1.5rem;
+.content p + ul {
+  margin-top: 0;
+}
+
+.content blockquote {
+  background-color: #ffffff;
+  border: 1px solid #d1d1d1;
+  border-left: 3px solid #d1d1d1;
+  padding: 1.25rem;
+  margin: 0 0 1.5rem 0;
+  font-style: normal;
+}
+
+.content blockquote p:last-child {
+  margin-bottom: 0;
 }

@@ -14,10 +14,7 @@ enableGitInfo = true
   customCSS = ["css/custom.css"]
 
 [Params.sidebar]
-  home = "right"
-  list = "right"
-  single = "right"
-  widgets = ["search"]
-
-[Params.widgets]
-  recent_num = 5
+  home = false
+  list = false
+  single = false
+  widgets = []
