@@ -7,7 +7,7 @@ date: 2015-11-29
 
 - [Design as Structure](/software-engineering-companion/software-design/design-as-structure/)
 - [Design as Process](/software-engineering-companion/software-design/design-as-process/)
-- [Interfaces and Abstractions](/interfaces-and-abstractions/)
+- [Interfaces and Abstractions](/software-engineering-companion/software-design/interfaces-and-abstractions/)
 - [Refactoring](/software-engineering-companion/software-design/refactoring/)
 - [Reuse](/software-engineering-companion/software-design/reuse/)
 - [Teams, Interfaces and Tests](/software-engineering-companion/software-design/teams-interfaces-and-tests/)

@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html class="no-js" lang="en">
+<head><script src="/livereload.js?mindelay=10&amp;v=2&amp;port=1313&amp;path=livereload" data-no-instant defer></script>
+	<meta charset="UTF-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1">
+	<title>The Processor and The Programmer - António Rito Silva</title>
+	<script>(function(d,e){d[e]=d[e].replace("no-js","js");})(document.documentElement,"className");</script>
+	<meta name="description" content="">
+	<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+	<link rel="dns-prefetch" href="//fonts.googleapis.com">
+	<link rel="dns-prefetch" href="//fonts.gstatic.com">
+	<link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Open+Sans:400,400i,700">
+
+	<link rel="stylesheet" href="/css/style.css">
+	<link rel="stylesheet" href="/css/custom.css">
+
+	<link rel="shortcut icon" href="/favicon.ico">
+		
+</head>
+<body class="body">
+	<div class="container container--outer">
+		<header class="header">
+	<div class="container header__container">
+		
+	<div class="logo">
+		<a class="logo__link" href="/" title="António Rito Silva" rel="home">
+			<div class="logo__item logo__text">
+					<div class="logo__title">António Rito Silva</div>
+					
+				</div>
+		</a>
+	</div>
+		<div class="divider"></div>
+	</div>
+</header>
+		<div class="wrapper flex">
+			<div class="primary">
+			
+<main class="main" role="main">
+	<article class="post">
+		<header class="post__header">
+			<div class="post__parent" style="margin-bottom: 0.5rem; font-size: 0.9rem;">
+				<a href="/software-engineering-companion/software-implementation/">&larr; Software Implementation</a>
+			</div>
+			<h1 class="post__title">The Processor and The Programmer</h1>
+				<div class="post__meta meta">
+<div class="meta__item-datetime meta__item">
+	<svg class="meta__icon icon icon-time" width="16" height="14" viewBox="0 0 30 28"><path d="M15 0a14 14 0 1 1 0 28 1 1 0 0 1 0-28m0 3a3 3 0 1 0 0 22 3 3 0 0 0 0-22m1 4h-2v8.4l6.8 4.4L22 18l-6-3.8z"/></svg><time class="meta__text" datetime="2015-12-01T00:00:00Z">December 01, 2015</time></div><div class="meta__item-git meta__item">
+  <a class="meta__link" href="https://github.com/antonioritosilva/antonioritosilva.github.io/commits/main/content/software-engineering-companion/software-implementation/the-processor-and-the-programmer/index.md" target="_blank" rel="noopener">
+    View revision history &amp; diffs
+  </a>
+</div></div>
+		</header>
+		<div class="content post__content clearfix">
+			<p>The answer to the question whether software should be written for the computer or for humans can be found on the relation between the salary of a developer and the price of a processor. First of all, code is to be read. Legible code reduces the cost, both during development and maintenance.</p>
+<p>So, can performance be ignored? Definitely not, but a few rules should be followed:</p>
+<ul>
+<li>Readable first, optimized later. It is easier to optimize a legible program than make legible an optimized one. Only a small part of the code needs to be optimized.</li>
+<li>Profile the code execution before optimizing it. The reasons behind non-performant code are often counter-intuitive. Between the code written by the developer and its execution by the hardware, compilers and caches play an important role in the optimization of the source code structure and execution to take advantage of the target machine characteristics.</li>
+<li>Demanding performance requirements are dealt by the software architecture. The software architecture isolates in a small set of modules the code that has to have good performance. This way, it is possible to associate concurrency and assign processors to these modules.</li>
+<li>Encapsulate the optimized code. If the requirements are identified during requirements engineering, it is inside the software architecture modules, if performance drawbacks are identified during development isolate the code that has to be optimized inside a module, while preserving the architectural design.</li>
+</ul>
+
+		</div>
+	</article>
+</main>
+
+
+
+
+			</div>
+			
+		</div>
+		
+	</div>
+<script async defer src="/js/menu.js"></script>
+</body>
+</html>

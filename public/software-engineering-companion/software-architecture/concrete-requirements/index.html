@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html class="no-js" lang="en">
+<head><script src="/livereload.js?mindelay=10&amp;v=2&amp;port=1313&amp;path=livereload" data-no-instant defer></script>
+	<meta charset="UTF-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1">
+	<title>Concrete Requirements - António Rito Silva</title>
+	<script>(function(d,e){d[e]=d[e].replace("no-js","js");})(document.documentElement,"className");</script>
+	<meta name="description" content="">
+	<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+	<link rel="dns-prefetch" href="//fonts.googleapis.com">
+	<link rel="dns-prefetch" href="//fonts.gstatic.com">
+	<link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Open+Sans:400,400i,700">
+
+	<link rel="stylesheet" href="/css/style.css">
+	<link rel="stylesheet" href="/css/custom.css">
+
+	<link rel="shortcut icon" href="/favicon.ico">
+		
+</head>
+<body class="body">
+	<div class="container container--outer">
+		<header class="header">
+	<div class="container header__container">
+		
+	<div class="logo">
+		<a class="logo__link" href="/" title="António Rito Silva" rel="home">
+			<div class="logo__item logo__text">
+					<div class="logo__title">António Rito Silva</div>
+					
+				</div>
+		</a>
+	</div>
+		<div class="divider"></div>
+	</div>
+</header>
+		<div class="wrapper flex">
+			<div class="primary">
+			
+<main class="main" role="main">
+	<article class="post">
+		<header class="post__header">
+			<div class="post__parent" style="margin-bottom: 0.5rem; font-size: 0.9rem;">
+				<a href="/software-engineering-companion/software-architecture/">&larr; Software Architecture</a>
+			</div>
+			<h1 class="post__title">Concrete Requirements</h1>
+				<div class="post__meta meta">
+<div class="meta__item-datetime meta__item">
+	<svg class="meta__icon icon icon-time" width="16" height="14" viewBox="0 0 30 28"><path d="M15 0a14 14 0 1 1 0 28 1 1 0 0 1 0-28m0 3a3 3 0 1 0 0 22 3 3 0 0 0 0-22m1 4h-2v8.4l6.8 4.4L22 18l-6-3.8z"/></svg><time class="meta__text" datetime="2015-11-29T00:00:00Z">November 29, 2015</time></div><div class="meta__item-git meta__item">
+  <a class="meta__link" href="https://github.com/antonioritosilva/antonioritosilva.github.io/commits/main/content/software-engineering-companion/software-architecture/concrete-requirements/index.md" target="_blank" rel="noopener">
+    View revision history &amp; diffs
+  </a>
+</div></div>
+		</header>
+		<div class="content post__content clearfix">
+			<p>The <em>raison d&rsquo;être</em> of a software architecture is to promote the reasoning about the system. To do so two aspects should be addressed: (1) concrete requirements; and (2) precise properties associated with the architecture elements and relations.</p>
+<p>To describe concrete requirements we have to avoid vague references to the performance of a system or its ability to deal with change. To strive for concreteness, a good rule of thumb is to associate a functional behaviour with the non-functional quality. For instance, when a student is executing a course enrolment&rsquo;s transaction it should not take more then 1 second. In this case we state what is the particular functionality and the level of quality it requires, complete in less than 1 second. But, is this specification concrete enough? Well, it depends. It is the architect&rsquo;s role to ask questions to verify it. Does the enrolment functionality occurs more often in a particular period? Suppose that the stakeholders tell him that there is an enrolment period where most of the enrolments occurs. Then, he can ask how many enrolments occur during this period. With this fresh information the software architect may restate the requirement to: <em>during the one week enrolment period, where up to 40000 enrolments occur, each enrolment should not take more than 1 second</em>.</p>
+<p>Consider now that by asking questions the architect comes out with a slightly different requirement: <em>during the first 3 hours of the enrolment period the system should be able to process half of the total number enrolments.</em> What is the difference between these two requirements? The first focus on the latency, how long does it take to the system to execute an enrolment request, whereas the latter expresses the throughput of the system, the number of operations it can perform per unit of time.</p>
+<p>What could be the impact of these requirements in the architecture? Performance requirements based on latency drives the architectural design of interactive systems, which try to reduce the response time to user requests, while throughput requirements may result in batch systems, that make a more efficient use of resources at the price of an unfair response to users, some may get their results much faster than others, without any apparent reason but for the internal scheduling the systems does of its resources.</p>
+<p>Consider a connector through which the client component, that the student uses, interacts with the server component that executes the enrolment requests. The properties of this connector may help us to reasoning how the architecture can fulfil the requirements.</p>
+<p>To support the first requirement we can caracterize the connector as a synchronous request/reply connector, that delivers requests to the server component in a first come first served (FCFS) order, to support the interactive behavior. Additionally, it is necessary to ensure that the computational power of the component server is sufficient to guarantee the required latency, for instance by specifying the hardware necessary to execute the component.</p>
+<p>The throughput quality may drive the architecture design to also have a synchronous request/reply connector that does an explicit queueing of requests and includes a scheduling policy which serve request in an optimized way. For instance, it may group requests for the same course such that it is not necessary to do several round trips between the database component, where information is persistently stored, and the server component, and have low granularity transactions, which reduzes the synchronization overhead. Note that the connector needs to be synchronous because the student expects a confirmation of the success of her request. Additionally, this example also illustrates that it is possible to implement a request/reply synchronous connector with internal asynchronous mechanisms, a queue and one worker task executing a scheduling algorithm.</p>
+
+		</div>
+	</article>
+</main>
+
+
+
+
+			</div>
+			
+		</div>
+		
+	</div>
+<script async defer src="/js/menu.js"></script>
+</body>
+</html>

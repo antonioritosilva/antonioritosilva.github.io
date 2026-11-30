@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+	<channel>
+		<title>Requirements Engineering on António Rito Silva</title>
+		<link>http://localhost:1313/software-engineering-companion/requirements-engineering/</link>
+		<description>Recent content in Requirements Engineering on António Rito Silva</description>
+		<generator>Hugo</generator>
+		<language>en-us</language>
+		
+		
+		
+		
+			<lastBuildDate>Tue, 01 Dec 2015 00:00:00 +0000</lastBuildDate>
+		
+			<atom:link href="http://localhost:1313/software-engineering-companion/requirements-engineering/index.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title>A Sea of Description Languages</title>
+				<link>http://localhost:1313/software-engineering-companion/requirements-engineering/a-sea-of-description-languages/</link>
+				<pubDate>Tue, 01 Dec 2015 00:00:00 +0000</pubDate>
+				<guid>http://localhost:1313/software-engineering-companion/requirements-engineering/a-sea-of-description-languages/</guid>
+				<description>&lt;p&gt;From natural language to formal specification languages, almost all kind of languages have been proposed to be used for the description of requirements. However, the use of natural language is unavoidable, even if the problem can be specified formally, and the team believes that it is worth the effort, it is necessary to use natural language to communicate with end users.&lt;/p&gt;&#xA;&lt;p&gt;To deal with the vagueness of natural language techniques have been proposed to &lt;a href=&#34;http://pcs.ieee.org/communication-resources-for-engineers/style/write-clearly-and-concisely/&#34;&gt;write clearly and concisely&lt;/a&gt; by using short sentences, avoiding redundancy, using simple words, etc. Structured natural language approaches, like the &lt;a href=&#34;https://www.volere.org/templates/volere-requirements-specification-template/&#34;&gt;Volere Template&lt;/a&gt;, enriches natural language with a structure that enforces some of the qualities of a requirements specification. These templates define the elements that a particular kind of requirement should have and provide check lists to enforce completeness. Additionally, to support traceability, they provide elements to describe dependences between requirements, the identification of the source of requirements, and the modules that implement them.&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>No Man&#39;s Land</title>
+				<link>http://localhost:1313/software-engineering-companion/requirements-engineering/no-mans-land/</link>
+				<pubDate>Tue, 01 Dec 2015 00:00:00 +0000</pubDate>
+				<guid>http://localhost:1313/software-engineering-companion/requirements-engineering/no-mans-land/</guid>
+				<description>&lt;p&gt;Software engineers have to conquer the problem space but they would happily be away of it.&lt;/p&gt;&#xA;&lt;p&gt;Software engineers love solutions. They like to play with several ways to solve a problem, compare them, discuss the advantages and disadvantages of each one of them, and explain the trade-offs and compromises taken to reach a particular solution. They feel comfortable in the solution space.&lt;/p&gt;&#xA;&lt;p&gt;Curiously you can also play in the problem space. It is possible to write nice descriptions of the problem, compare them, and discuss their advantages and disadvantages. However, software engineers do not feel comfortable because it can become a never ending game, a kind of language trap. The description of the problem becomes an end in itself.&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>Solutions in the Problem Space</title>
+				<link>http://localhost:1313/software-engineering-companion/requirements-engineering/solutions-in-the-problem-space/</link>
+				<pubDate>Tue, 01 Dec 2015 00:00:00 +0000</pubDate>
+				<guid>http://localhost:1313/software-engineering-companion/requirements-engineering/solutions-in-the-problem-space/</guid>
+				<description>&lt;p&gt;Software development process is a sequence of problem and solution descriptions, where the description that solves a problem, stated in another description, becomes the problem of the next stage. The same occurs in the problem space, in the requirements engineering process.&lt;/p&gt;&#xA;&lt;p&gt;The first main distinction is between the user requirements definition and the system requirements. Both descriptions belong to the problem space and they are simultaneously problem and solution descriptions. The user requirements definition describes how a system can solve a business problem. Therefore, it is the solution for the business problem, but it is also the problem for which the system requirements specification provides a solution. The system requirements specification details the system developers have to implement, and so, it is the problem description that is provided for the software architects and developers.&lt;/p&gt;</description>
+			</item>
+	</channel>
+</rss>

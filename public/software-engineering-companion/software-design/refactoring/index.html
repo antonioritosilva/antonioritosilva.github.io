@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html class="no-js" lang="en">
+<head><script src="/livereload.js?mindelay=10&amp;v=2&amp;port=1313&amp;path=livereload" data-no-instant defer></script>
+	<meta charset="UTF-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1">
+	<title>Refactoring - António Rito Silva</title>
+	<script>(function(d,e){d[e]=d[e].replace("no-js","js");})(document.documentElement,"className");</script>
+	<meta name="description" content="">
+	<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+	<link rel="dns-prefetch" href="//fonts.googleapis.com">
+	<link rel="dns-prefetch" href="//fonts.gstatic.com">
+	<link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Open+Sans:400,400i,700">
+
+	<link rel="stylesheet" href="/css/style.css">
+	<link rel="stylesheet" href="/css/custom.css">
+
+	<link rel="shortcut icon" href="/favicon.ico">
+		
+</head>
+<body class="body">
+	<div class="container container--outer">
+		<header class="header">
+	<div class="container header__container">
+		
+	<div class="logo">
+		<a class="logo__link" href="/" title="António Rito Silva" rel="home">
+			<div class="logo__item logo__text">
+					<div class="logo__title">António Rito Silva</div>
+					
+				</div>
+		</a>
+	</div>
+		<div class="divider"></div>
+	</div>
+</header>
+		<div class="wrapper flex">
+			<div class="primary">
+			
+<main class="main" role="main">
+	<article class="post">
+		<header class="post__header">
+			<div class="post__parent" style="margin-bottom: 0.5rem; font-size: 0.9rem;">
+				<a href="/software-engineering-companion/software-design/">&larr; Software Design</a>
+			</div>
+			<h1 class="post__title">Refactoring</h1>
+				<div class="post__meta meta">
+<div class="meta__item-datetime meta__item">
+	<svg class="meta__icon icon icon-time" width="16" height="14" viewBox="0 0 30 28"><path d="M15 0a14 14 0 1 1 0 28 1 1 0 0 1 0-28m0 3a3 3 0 1 0 0 22 3 3 0 0 0 0-22m1 4h-2v8.4l6.8 4.4L22 18l-6-3.8z"/></svg><time class="meta__text" datetime="2015-12-01T00:00:00Z">December 01, 2015</time></div><div class="meta__item-git meta__item">
+  <a class="meta__link" href="https://github.com/antonioritosilva/antonioritosilva.github.io/commits/main/content/software-engineering-companion/software-design/refactoring/index.md" target="_blank" rel="noopener">
+    View revision history &amp; diffs
+  </a>
+</div></div>
+		</header>
+		<div class="content post__content clearfix">
+			<div style="position: relative; padding-bottom: 56.25%; height: 0; overflow: hidden;">
+			<iframe allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share; fullscreen" loading="eager" referrerpolicy="strict-origin-when-cross-origin" src="https://www.youtube.com/embed/J-1o5aF-0oc?autoplay=0&amp;controls=1&amp;end=0&amp;loop=0&amp;mute=0&amp;start=0" style="position: absolute; top: 0; left: 0; width: 100%; height: 100%; border:0;" title="YouTube video"></iframe>
+		</div>
+
+<p>For years the cost of change in software development was considered to increase exponentially with how late it occurs during the development process. Due to this believe the methodologies have promoted an extensive and detailed requirements engineering phase such that the development team is not surprised by the need to change the code during development. Write it once, never need to change it, was the wanted rule. Besides requirements also the design of the system was done upfront to avoid changes of the code structure late in the project. As a result <a href="http://en.wikipedia.org/wiki/Analysis_paralysis">analysis paralysis</a> is a negative behaviour associated with the desire to make the correct decisions before the implementation starts.</p>
+<p>Software is a digital artefact, in the sense that a change in a single bit can break it, contrarily to other engineering artefacts that support a certain level of changes. For instance, it is possible to add new floors atop old buildings. Therefore, the cost of software change is due to the easiness software breaks when changed and the effort necessary to fix it. Debugging is a time and human resources consuming activity. Identifying the fault associated with a failure takes time, which increases with the distance between the fault introduction and the failure manifestation. On the other hand, the effort spent to identify the fault, either by using a debugger or, more prosaically, by printing messages on the standard output, is lost once the bug is fixed. However, if the code has a good coverage of regressive tests any change that breaks the code is immediately identified and the effort to fix the code is reduced.</p>
+<p>The existence of an extensive set of automatic regressive tests in the code revokes the old rule of cost of software change because the cost is uniform along the whole software development cycle. As a consequence, refactoring, a new software design technique that allows the identification and definition of abstractions on the context of the implemented functionality, becomes possible. The complexity introduced by the design is confined to the required by the implemented functionalities, no more, no less.</p>
+<p>Refactoring the code, which means changing the structure of the code while preserving its functionality, should be done in very small steps such that the code never breaks, and if it does the last changes should be so small that the time required to identify the fault is short, keeping the cost of change uniform. Therefore a few rules should be followed when refactoring the code:</p>
+<ul>
+<li>The code that is going to change is only removed at the end. If the code was removed at the begin the functionality would break.</li>
+<li>Introduce code if smaller refactoring steps are required. This auxiliary code is only there to avoid big gaps during the change, which may break the code, and it is removed at the end, when the refactoring is complete.</li>
+<li>When a bug is found for which there isn&rsquo;t a test that fails, write the test before starting the debug. This increases the coverage of tests and reduce the cost of change in the future.</li>
+<li>Either introduce new functionality or refactor code, do not do both at the same time. Refactoring is finding the structure that best fits a set of working functionality.</li>
+</ul>
+<p>The integration of <a href="/software-engineering-companion/verification-and-validation/teste-first/" title="Verification and Validation">test-first programming</a> and refactoring results on test-driven development. A method which has three steps: (1) write a test that fails but specifies a required functionality; (2) Implement the functionality such that the test passes; (3) refactor the code such that the structure has the abstractions that fit the implemented functionality.</p>
+<p>Refactoring has other goals besides design. It is the basis of an idea of living code, where it is constantly changed by the development team, fostering a shared ownership of the code. <a href="http://martinfowler.com/articles/workflowsOfRefactoring/">Workflows of refactoring</a> describes the different applications: test-driven development, litter-pickup, comprehension, preparatory, planned, and long term.</p>
+
+		</div>
+	</article>
+</main>
+
+
+
+
+			</div>
+			
+		</div>
+		
+	</div>
+<script async defer src="/js/menu.js"></script>
+</body>
+</html>

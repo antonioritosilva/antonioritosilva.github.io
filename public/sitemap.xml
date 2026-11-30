@@ -2,125 +2,221 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
   xmlns:xhtml="http://www.w3.org/1999/xhtml">
   <url>
+    <loc>http://localhost:1313/historias-para-criancas/o-urso-paranoico/</loc>
+    <lastmod>2026-11-30T16:38:36+00:00</lastmod>
+  </url><url>
     <loc>http://localhost:1313/o-amor-e-um-misterio-de-eufrates-3200-a-c/</loc>
-    <lastmod>2026-04-05T00:00:00+00:00</lastmod>
+    <lastmod>2026-11-30T16:38:36+00:00</lastmod>
   </url><url>
     <loc>http://localhost:1313/software-engineering-companion/software-engineering-in-the-age-of-vibe-coding/who-knows/</loc>
-    <lastmod>2026-04-01T00:00:00+00:00</lastmod>
+    <lastmod>2026-11-30T16:38:36+00:00</lastmod>
   </url><url>
     <loc>http://localhost:1313/software-engineering-companion/software-engineering-in-the-age-of-vibe-coding/and-now-why/</loc>
-    <lastmod>2026-03-25T00:00:00+00:00</lastmod>
+    <lastmod>2026-11-30T16:38:36+00:00</lastmod>
   </url><url>
     <loc>http://localhost:1313/software-engineering-companion/software-engineering-in-the-age-of-vibe-coding/what-is-what/</loc>
-    <lastmod>2026-03-18T00:00:00+00:00</lastmod>
+    <lastmod>2026-11-30T16:38:36+00:00</lastmod>
   </url><url>
     <loc>http://localhost:1313/software-engineering-companion/software-engineering-in-the-age-of-vibe-coding/to-ide-or-to-llm/</loc>
-    <lastmod>2026-03-12T00:00:00+00:00</lastmod>
+    <lastmod>2026-11-30T16:38:36+00:00</lastmod>
   </url><url>
     <loc>http://localhost:1313/software-engineering-companion/software-engineering-in-the-age-of-vibe-coding/what-why-how/</loc>
-    <lastmod>2026-03-06T00:00:00+00:00</lastmod>
+    <lastmod>2026-11-30T16:38:36+00:00</lastmod>
   </url><url>
     <loc>http://localhost:1313/software-engineering-companion/software-engineering-in-the-age-of-vibe-coding/software-architect-the-new-software-engineer/</loc>
-    <lastmod>2026-02-25T00:00:00+00:00</lastmod>
+    <lastmod>2026-11-30T16:38:36+00:00</lastmod>
   </url><url>
     <loc>http://localhost:1313/software-engineering-companion/software-engineering-in-the-age-of-vibe-coding/how-does-software-development-powered-by-llm-based-tools-impact-the-software-engineering-discipline/</loc>
-    <lastmod>2026-02-24T00:00:00+00:00</lastmod>
+    <lastmod>2026-11-30T16:38:36+00:00</lastmod>
   </url><url>
     <loc>http://localhost:1313/software-engineering-companion/software-engineering-in-the-age-of-vibe-coding/to-review-or-not-to-review/</loc>
-    <lastmod>2026-02-24T00:00:00+00:00</lastmod>
+    <lastmod>2026-11-30T16:38:36+00:00</lastmod>
   </url><url>
     <loc>http://localhost:1313/software-engineering-companion/software-engineering-in-the-age-of-vibe-coding/what-does-spec-driven-llm-based-software-development-mean/</loc>
-    <lastmod>2026-02-24T00:00:00+00:00</lastmod>
+    <lastmod>2026-11-30T16:38:36+00:00</lastmod>
   </url><url>
     <loc>http://localhost:1313/software-engineering-companion/software-engineering-in-the-age-of-vibe-coding/</loc>
-    <lastmod>2026-02-17T00:00:00+00:00</lastmod>
+    <lastmod>2026-11-30T16:38:36+00:00</lastmod>
   </url><url>
     <loc>http://localhost:1313/da-memoria-da-areia-dos-bichos/cairo/</loc>
-    <lastmod>2024-02-04T00:00:00+00:00</lastmod>
+    <lastmod>2026-11-30T16:38:36+00:00</lastmod>
   </url><url>
     <loc>http://localhost:1313/da-memoria-da-areia-dos-bichos/cicadidae/</loc>
-    <lastmod>2024-02-04T00:00:00+00:00</lastmod>
+    <lastmod>2026-11-30T16:38:36+00:00</lastmod>
   </url><url>
     <loc>http://localhost:1313/da-memoria-da-areia-dos-bichos/</loc>
-    <lastmod>2026-11-30T01:45:50+00:00</lastmod>
+    <lastmod>2026-11-30T16:38:36+00:00</lastmod>
   </url><url>
     <loc>http://localhost:1313/da-memoria-da-areia-dos-bichos/floresta/</loc>
-    <lastmod>2024-02-04T00:00:00+00:00</lastmod>
+    <lastmod>2026-11-30T16:38:36+00:00</lastmod>
   </url><url>
     <loc>http://localhost:1313/da-memoria-da-areia-dos-bichos/gallus-prostratus/</loc>
-    <lastmod>2024-02-04T00:00:00+00:00</lastmod>
+    <lastmod>2026-11-30T16:38:36+00:00</lastmod>
   </url><url>
     <loc>http://localhost:1313/da-memoria-da-areia-dos-bichos/idealismo-materialista/</loc>
-    <lastmod>2024-02-04T00:00:00+00:00</lastmod>
+    <lastmod>2026-11-30T16:38:36+00:00</lastmod>
   </url><url>
     <loc>http://localhost:1313/da-memoria-da-areia-dos-bichos/o-do-desassossego/</loc>
-    <lastmod>2024-02-04T00:00:00+00:00</lastmod>
+    <lastmod>2026-11-30T16:38:36+00:00</lastmod>
   </url><url>
     <loc>http://localhost:1313/da-memoria-da-areia-dos-bichos/o-primeiro-dia-da-ano-da-areia/</loc>
-    <lastmod>2024-02-04T00:00:00+00:00</lastmod>
+    <lastmod>2026-11-30T16:38:36+00:00</lastmod>
   </url><url>
     <loc>http://localhost:1313/da-memoria-da-areia-dos-bichos/rio/</loc>
-    <lastmod>2024-02-04T00:00:00+00:00</lastmod>
+    <lastmod>2026-11-30T16:38:36+00:00</lastmod>
   </url><url>
     <loc>http://localhost:1313/25abrilsempre/</loc>
-    <lastmod>2026-11-30T01:45:50+00:00</lastmod>
+    <lastmod>2026-11-30T16:38:36+00:00</lastmod>
+  </url><url>
+    <loc>http://localhost:1313/historias-para-criancas/sociedade-sem-classes/</loc>
+    <lastmod>2026-11-30T16:38:36+00:00</lastmod>
+  </url><url>
+    <loc>http://localhost:1313/cancoes-da-inocencia/opsinas-e-outras-proteinas/</loc>
+    <lastmod>2026-11-30T16:38:36+00:00</lastmod>
+  </url><url>
+    <loc>http://localhost:1313/historias-para-criancas/o-burro-castanho/</loc>
+    <lastmod>2026-11-30T16:38:36+00:00</lastmod>
+  </url><url>
+    <loc>http://localhost:1313/cancoes-da-inocencia/de-joelhos-prostrado/</loc>
+    <lastmod>2026-11-30T16:38:36+00:00</lastmod>
   </url><url>
     <loc>http://localhost:1313/historias-para-criancas/</loc>
     <lastmod>2026-11-30T01:45:50+00:00</lastmod>
+  </url><url>
+    <loc>http://localhost:1313/historias-para-criancas/o-homem-que-vivia-com-duas-formigas/</loc>
+    <lastmod>2026-11-30T16:38:36+00:00</lastmod>
+  </url><url>
+    <loc>http://localhost:1313/cancoes-da-inocencia/bailado-do-deuses/</loc>
+    <lastmod>2026-11-30T16:38:36+00:00</lastmod>
   </url><url>
     <loc>http://localhost:1313/cancoes-da-inocencia/</loc>
     <lastmod>2026-11-30T01:45:50+00:00</lastmod>
   </url><url>
     <loc>http://localhost:1313/25abrilsempre/hilario-mendes/</loc>
-    <lastmod>2022-09-10T00:00:00+00:00</lastmod>
+    <lastmod>2026-11-30T16:38:36+00:00</lastmod>
   </url><url>
     <loc>http://localhost:1313/25abrilsempre/ver-agir-imaginar/</loc>
-    <lastmod>2021-12-19T00:00:00+00:00</lastmod>
+    <lastmod>2026-11-30T16:38:36+00:00</lastmod>
   </url><url>
     <loc>http://localhost:1313/25abrilsempre/cuscovihoes/</loc>
-    <lastmod>2021-11-06T00:00:00+00:00</lastmod>
+    <lastmod>2026-11-30T16:38:36+00:00</lastmod>
   </url><url>
     <loc>http://localhost:1313/25abrilsempre/so-se-estanca-na-torrente/</loc>
-    <lastmod>2021-04-25T00:00:00+00:00</lastmod>
+    <lastmod>2026-11-30T16:38:36+00:00</lastmod>
   </url><url>
     <loc>http://localhost:1313/25abrilsempre/nadinha/</loc>
-    <lastmod>2020-06-29T00:00:00+00:00</lastmod>
+    <lastmod>2026-11-30T16:38:36+00:00</lastmod>
   </url><url>
     <loc>http://localhost:1313/25abrilsempre/o-centro-do-labirinto-esta-na-cozinha/</loc>
-    <lastmod>2019-11-30T00:00:00+00:00</lastmod>
+    <lastmod>2026-11-30T16:38:36+00:00</lastmod>
   </url><url>
     <loc>http://localhost:1313/25abrilsempre/a-arruada-do-dr-humberto-mascarenhas/</loc>
-    <lastmod>2019-05-26T00:00:00+00:00</lastmod>
+    <lastmod>2026-11-30T16:38:36+00:00</lastmod>
   </url><url>
     <loc>http://localhost:1313/25abrilsempre/mouco-segundo-armindo-por-umbertsetentaoito/</loc>
-    <lastmod>2019-03-24T00:00:00+00:00</lastmod>
+    <lastmod>2026-11-30T16:38:36+00:00</lastmod>
   </url><url>
     <loc>http://localhost:1313/25abrilsempre/perante-a-esfinge/</loc>
-    <lastmod>2019-02-10T00:00:00+00:00</lastmod>
+    <lastmod>2026-11-30T16:38:36+00:00</lastmod>
   </url><url>
     <loc>http://localhost:1313/25abrilsempre/quarto/</loc>
-    <lastmod>2018-08-30T00:00:00+00:00</lastmod>
+    <lastmod>2026-11-30T16:38:36+00:00</lastmod>
   </url><url>
     <loc>http://localhost:1313/25abrilsempre/nona-licao-o-sentido-da-vida/</loc>
-    <lastmod>2018-08-13T00:00:00+00:00</lastmod>
+    <lastmod>2026-11-30T16:38:36+00:00</lastmod>
   </url><url>
     <loc>http://localhost:1313/25abrilsempre/angola-e-nossa-romeu/</loc>
-    <lastmod>2018-05-20T00:00:00+00:00</lastmod>
+    <lastmod>2026-11-30T16:38:36+00:00</lastmod>
+  </url><url>
+    <loc>http://localhost:1313/software-engineering-companion/software-architecture/case-studies/building-microservices-squarespace/</loc>
+    <lastmod>2017-11-10T00:00:00+00:00</lastmod>
+  </url><url>
+    <loc>http://localhost:1313/software-engineering-companion/software-architecture/case-studies/take-two-evolving-microservice-architectures/</loc>
+    <lastmod>2017-11-10T00:00:00+00:00</lastmod>
+  </url><url>
+    <loc>http://localhost:1313/software-engineering-companion/software-architecture/case-studies/the-journey-to-microservices-from-a-startup-perspective/</loc>
+    <lastmod>2017-11-09T00:00:00+00:00</lastmod>
   </url><url>
     <loc>http://localhost:1313/25abrilsempre/plosaires-zalo/</loc>
-    <lastmod>2017-10-28T00:00:00+00:00</lastmod>
+    <lastmod>2026-11-30T16:38:36+00:00</lastmod>
   </url><url>
     <loc>http://localhost:1313/25abrilsempre/selva-madalena/</loc>
-    <lastmod>2017-07-09T00:00:00+00:00</lastmod>
+    <lastmod>2026-11-30T16:38:36+00:00</lastmod>
   </url><url>
     <loc>http://localhost:1313/25abrilsempre/mata-moscas-joaninha/</loc>
-    <lastmod>2016-10-09T00:00:00+00:00</lastmod>
+    <lastmod>2026-11-30T16:38:36+00:00</lastmod>
   </url><url>
     <loc>http://localhost:1313/25abrilsempre/gravidade-goncalo/</loc>
-    <lastmod>2016-08-23T00:00:00+00:00</lastmod>
+    <lastmod>2026-11-30T16:38:36+00:00</lastmod>
   </url><url>
     <loc>http://localhost:1313/25abrilsempre/pequeno-politico-humberto/</loc>
-    <lastmod>2016-08-09T00:00:00+00:00</lastmod>
+    <lastmod>2026-11-30T16:38:36+00:00</lastmod>
+  </url><url>
+    <loc>http://localhost:1313/software-engineering-companion/software-architecture/business-logic-and-scale/</loc>
+    <lastmod>2015-12-17T00:00:00+00:00</lastmod>
+  </url><url>
+    <loc>http://localhost:1313/software-engineering-companion/requirements-engineering/a-sea-of-description-languages/</loc>
+    <lastmod>2015-12-01T00:00:00+00:00</lastmod>
+  </url><url>
+    <loc>http://localhost:1313/software-engineering-companion/verification-and-validation/black-and-white-box/</loc>
+    <lastmod>2015-12-01T00:00:00+00:00</lastmod>
+  </url><url>
+    <loc>http://localhost:1313/software-engineering-companion/verification-and-validation/build-the-right-product/</loc>
+    <lastmod>2015-12-01T00:00:00+00:00</lastmod>
+  </url><url>
+    <loc>http://localhost:1313/software-engineering-companion/software-design/design-as-process/</loc>
+    <lastmod>2015-12-01T00:00:00+00:00</lastmod>
+  </url><url>
+    <loc>http://localhost:1313/software-engineering-companion/software-design/design-as-structure/</loc>
+    <lastmod>2015-12-01T00:00:00+00:00</lastmod>
+  </url><url>
+    <loc>http://localhost:1313/software-engineering-companion/software-evolution/evolution-process/</loc>
+    <lastmod>2015-12-01T00:00:00+00:00</lastmod>
+  </url><url>
+    <loc>http://localhost:1313/software-engineering-companion/software-design/interfaces-and-abstractions/</loc>
+    <lastmod>2015-12-01T00:00:00+00:00</lastmod>
+  </url><url>
+    <loc>http://localhost:1313/software-engineering-companion/software-evolution/knowledge-recovery/</loc>
+    <lastmod>2015-12-01T00:00:00+00:00</lastmod>
+  </url><url>
+    <loc>http://localhost:1313/software-engineering-companion/software-implementation/living-code-base/</loc>
+    <lastmod>2015-12-01T00:00:00+00:00</lastmod>
+  </url><url>
+    <loc>http://localhost:1313/software-engineering-companion/software-evolution/maintenance-or-evolution/</loc>
+    <lastmod>2015-12-01T00:00:00+00:00</lastmod>
+  </url><url>
+    <loc>http://localhost:1313/software-engineering-companion/requirements-engineering/no-mans-land/</loc>
+    <lastmod>2015-12-01T00:00:00+00:00</lastmod>
+  </url><url>
+    <loc>http://localhost:1313/software-engineering-companion/software-design/refactoring/</loc>
+    <lastmod>2015-12-01T00:00:00+00:00</lastmod>
+  </url><url>
+    <loc>http://localhost:1313/software-engineering-companion/software-design/reuse/</loc>
+    <lastmod>2015-12-01T00:00:00+00:00</lastmod>
+  </url><url>
+    <loc>http://localhost:1313/software-engineering-companion/verification-and-validation/reviews-and-inspections/</loc>
+    <lastmod>2015-12-01T00:00:00+00:00</lastmod>
+  </url><url>
+    <loc>http://localhost:1313/software-engineering-companion/requirements-engineering/solutions-in-the-problem-space/</loc>
+    <lastmod>2015-12-01T00:00:00+00:00</lastmod>
+  </url><url>
+    <loc>http://localhost:1313/software-engineering-companion/software-design/teams-interfaces-and-tests/</loc>
+    <lastmod>2015-12-01T00:00:00+00:00</lastmod>
+  </url><url>
+    <loc>http://localhost:1313/software-engineering-companion/verification-and-validation/teste-first/</loc>
+    <lastmod>2015-12-01T00:00:00+00:00</lastmod>
+  </url><url>
+    <loc>http://localhost:1313/software-engineering-companion/verification-and-validation/testing/</loc>
+    <lastmod>2015-12-01T00:00:00+00:00</lastmod>
+  </url><url>
+    <loc>http://localhost:1313/software-engineering-companion/verification-and-validation/testing-a-pervasive-activity/</loc>
+    <lastmod>2015-12-01T00:00:00+00:00</lastmod>
+  </url><url>
+    <loc>http://localhost:1313/software-engineering-companion/software-implementation/the-processor-and-the-programmer/</loc>
+    <lastmod>2015-12-01T00:00:00+00:00</lastmod>
+  </url><url>
+    <loc>http://localhost:1313/software-engineering-companion/verification-and-validation/the-testing-process/</loc>
+    <lastmod>2015-12-01T00:00:00+00:00</lastmod>
   </url><url>
     <loc>http://localhost:1313/software-engineering-companion/project-management/common-language/</loc>
     <lastmod>2026-11-30T01:45:50+00:00</lastmod>
@@ -152,41 +248,95 @@
     <loc>http://localhost:1313/software-engineering-companion/project-management/team-organization/</loc>
     <lastmod>2026-11-30T01:45:50+00:00</lastmod>
   </url><url>
+    <loc>http://localhost:1313/software-engineering-companion/software-process/annotated-reading/</loc>
+    <lastmod>2015-11-29T00:00:00+00:00</lastmod>
+  </url><url>
+    <loc>http://localhost:1313/software-engineering-companion/software-architecture/architecture-validation/</loc>
+    <lastmod>2015-11-29T00:00:00+00:00</lastmod>
+  </url><url>
+    <loc>http://localhost:1313/software-engineering-companion/software-architecture/case-studies/</loc>
+    <lastmod>2015-11-29T00:00:00+00:00</lastmod>
+  </url><url>
+    <loc>http://localhost:1313/software-engineering-companion/software-architecture/concrete-requirements/</loc>
+    <lastmod>2015-11-29T00:00:00+00:00</lastmod>
+  </url><url>
+    <loc>http://localhost:1313/software-engineering-companion/software-architecture/case-studies/continuous-integration/</loc>
+    <lastmod>2015-11-29T00:00:00+00:00</lastmod>
+  </url><url>
     <loc>http://localhost:1313/software-engineering-companion/what-is-software-engineering/definition-of-software-enginnering/</loc>
     <lastmod>2026-11-30T01:45:50+00:00</lastmod>
+  </url><url>
+    <loc>http://localhost:1313/software-engineering-companion/software-architecture/design-and-architecture/</loc>
+    <lastmod>2015-11-29T00:00:00+00:00</lastmod>
+  </url><url>
+    <loc>http://localhost:1313/software-engineering-companion/software-architecture/case-studies/dvds-catalog-a-toy-example-of-modularity/</loc>
+    <lastmod>2015-11-29T00:00:00+00:00</lastmod>
+  </url><url>
+    <loc>http://localhost:1313/software-engineering-companion/software-architecture/enterprise-wide-applications-vs-world-wide-applications/</loc>
+    <lastmod>2015-11-29T00:00:00+00:00</lastmod>
+  </url><url>
+    <loc>http://localhost:1313/software-engineering-companion/software-architecture/from-the-mainframe-to-the-cloud-back-and-forth/</loc>
+    <lastmod>2015-11-29T00:00:00+00:00</lastmod>
+  </url><url>
+    <loc>http://localhost:1313/software-engineering-companion/software-architecture/case-studies/graphite/</loc>
+    <lastmod>2015-11-29T00:00:00+00:00</lastmod>
+  </url><url>
+    <loc>http://localhost:1313/software-engineering-companion/software-architecture/case-studies/infinispan/</loc>
+    <lastmod>2015-11-29T00:00:00+00:00</lastmod>
+  </url><url>
+    <loc>http://localhost:1313/software-engineering-companion/software-architecture/modifiability-by-example/</loc>
+    <lastmod>2015-11-29T00:00:00+00:00</lastmod>
+  </url><url>
+    <loc>http://localhost:1313/software-engineering-companion/software-architecture/case-studies/nginx/</loc>
+    <lastmod>2015-11-29T00:00:00+00:00</lastmod>
+  </url><url>
+    <loc>http://localhost:1313/software-engineering-companion/software-process/process-models/</loc>
+    <lastmod>2015-11-29T00:00:00+00:00</lastmod>
   </url><url>
     <loc>http://localhost:1313/software-engineering-companion/project-management/</loc>
     <lastmod>2026-11-30T01:45:50+00:00</lastmod>
   </url><url>
     <loc>http://localhost:1313/software-engineering-companion/requirements-engineering/</loc>
-    <lastmod>2026-11-30T01:45:50+00:00</lastmod>
+    <lastmod>2015-11-29T00:00:00+00:00</lastmod>
+  </url><url>
+    <loc>http://localhost:1313/software-engineering-companion/software-architecture/case-studies/scalable-web-architecture-and-distributed-systems/</loc>
+    <lastmod>2015-11-29T00:00:00+00:00</lastmod>
   </url><url>
     <loc>http://localhost:1313/software-engineering-companion/software-architecture/</loc>
-    <lastmod>2026-11-30T01:45:50+00:00</lastmod>
+    <lastmod>2015-11-29T00:00:00+00:00</lastmod>
+  </url><url>
+    <loc>http://localhost:1313/software-engineering-companion/software-architecture/software-architecture-and-agile-approaches/</loc>
+    <lastmod>2015-11-29T00:00:00+00:00</lastmod>
   </url><url>
     <loc>http://localhost:1313/software-engineering-companion/what-is-software-engineering/software-as-art-and-engineering/</loc>
     <lastmod>2026-11-30T01:45:50+00:00</lastmod>
   </url><url>
     <loc>http://localhost:1313/software-engineering-companion/software-design/</loc>
-    <lastmod>2026-11-30T01:45:50+00:00</lastmod>
+    <lastmod>2015-11-29T00:00:00+00:00</lastmod>
   </url><url>
     <loc>http://localhost:1313/software-engineering-companion/what-is-software-engineering/software-development-as-a-formalisation-process/</loc>
     <lastmod>2026-11-30T01:45:50+00:00</lastmod>
   </url><url>
     <loc>http://localhost:1313/software-engineering-companion/software-evolution/</loc>
-    <lastmod>2026-11-30T01:45:50+00:00</lastmod>
+    <lastmod>2015-11-29T00:00:00+00:00</lastmod>
   </url><url>
     <loc>http://localhost:1313/software-engineering-companion/software-implementation/</loc>
-    <lastmod>2026-11-30T01:45:50+00:00</lastmod>
+    <lastmod>2015-11-29T00:00:00+00:00</lastmod>
   </url><url>
     <loc>http://localhost:1313/software-engineering-companion/software-process/</loc>
-    <lastmod>2026-11-30T01:45:50+00:00</lastmod>
+    <lastmod>2015-11-29T00:00:00+00:00</lastmod>
+  </url><url>
+    <loc>http://localhost:1313/software-engineering-companion/software-process/stages-activities-products-and-milestones/</loc>
+    <lastmod>2015-11-29T00:00:00+00:00</lastmod>
   </url><url>
     <loc>http://localhost:1313/software-engineering-companion/what-is-software-engineering/the-scope-of-software-engineering/</loc>
     <lastmod>2026-11-30T01:45:50+00:00</lastmod>
   </url><url>
+    <loc>http://localhost:1313/software-engineering-companion/software-architecture/usability-by-example/</loc>
+    <lastmod>2015-11-29T00:00:00+00:00</lastmod>
+  </url><url>
     <loc>http://localhost:1313/software-engineering-companion/verification-and-validation/</loc>
-    <lastmod>2026-11-30T01:45:50+00:00</lastmod>
+    <lastmod>2015-11-29T00:00:00+00:00</lastmod>
   </url><url>
     <loc>http://localhost:1313/</loc>
     <lastmod>2026-11-30T01:45:50+00:00</lastmod>
@@ -202,6 +352,8 @@
   </url><url>
     <loc>http://localhost:1313/software-engineering-companion/why-do-we-need-a-companion/</loc>
     <lastmod>2026-11-30T01:45:50+00:00</lastmod>
+  </url><url>
+    <loc>http://localhost:1313/software-engineering-companion/software-architecture/annotated-reading/</loc>
   </url><url>
     <loc>http://localhost:1313/categories/</loc>
   </url><url>

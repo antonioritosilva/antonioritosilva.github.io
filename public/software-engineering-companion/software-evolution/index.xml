@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+	<channel>
+		<title>Software Evolution on António Rito Silva</title>
+		<link>http://localhost:1313/software-engineering-companion/software-evolution/</link>
+		<description>Recent content in Software Evolution on António Rito Silva</description>
+		<generator>Hugo</generator>
+		<language>en-us</language>
+		
+		
+		
+		
+			<lastBuildDate>Tue, 01 Dec 2015 00:00:00 +0000</lastBuildDate>
+		
+			<atom:link href="http://localhost:1313/software-engineering-companion/software-evolution/index.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title>Evolution Process</title>
+				<link>http://localhost:1313/software-engineering-companion/software-evolution/evolution-process/</link>
+				<pubDate>Tue, 01 Dec 2015 00:00:00 +0000</pubDate>
+				<guid>http://localhost:1313/software-engineering-companion/software-evolution/evolution-process/</guid>
+				<description>&lt;p&gt;The evolution process starts by concerning about the feasibility of the evolution. Given a system, in some cases a legacy system, it is necessary to decide whether it should be partially or completely rewritten, or if it can be taken out of service. This feasibility analysis is based on the value of the system for the business and its level of degradation. The former is relevant to decide whether the system can be discontinued and the service it currently provides moved to other systems or replaced by organizational procedures. The level of degradation impacts on the cost of maintenance which may require the need for reengineering or replacement of the system by a new one if it has a high business value.&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>Knowledge Recovery</title>
+				<link>http://localhost:1313/software-engineering-companion/software-evolution/knowledge-recovery/</link>
+				<pubDate>Tue, 01 Dec 2015 00:00:00 +0000</pubDate>
+				<guid>http://localhost:1313/software-engineering-companion/software-evolution/knowledge-recovery/</guid>
+				<description>&lt;p&gt;A consequence of the degradation of a system is the lost of knowledge about it. Therefore, the software artifact becomes a black box that performs its duties but we do not know how.&lt;/p&gt;&#xA;&lt;p&gt;Software reengineering is the process where it is gathered knowledge about a software artefact in order to create other representations of it. These representations can be higher level, like informal documentation or abstract models of the artefact, or at the same level of abstraction, like the rewriting of the artefact in another programming language or restructuring it in the same programming language.&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>Maintenance or Evolution</title>
+				<link>http://localhost:1313/software-engineering-companion/software-evolution/maintenance-or-evolution/</link>
+				<pubDate>Tue, 01 Dec 2015 00:00:00 +0000</pubDate>
+				<guid>http://localhost:1313/software-engineering-companion/software-evolution/maintenance-or-evolution/</guid>
+				<description>&lt;p&gt;When the software artefact is finally delivery and goes live finishes the software development cycle and starts the maintenance. What distinguishes these two phases of a software artefact? Why should maintenance be considered as distinct from development?&lt;/p&gt;&#xA;&lt;p&gt;Mainly because of the word &amp;ldquo;finish&amp;rdquo;. When the product is delivered the development context is dismantled. The development team starts working in another project and, eventually, only a few elements will continue to provide support to the product, which has impact on their motivation. Less skilled developers are usually assigned to maintenance because it is not a critical activity of the business, the revenue of maintenance activities are smaller than the development revenue. Besides, the code base stops being a &lt;a href=&#34;http://localhost:1313/software-engineering-companion/software-implementation/living-code-base/&#34; title=&#34;Software Implementation&#34;&gt;living code base&lt;/a&gt;, which means that it will eventually degraded because of the lack of an immediate knowledge about its structure and functionality. Most changes to the code will be opportunistic and aiming at fixing the emerging problems, which will further result in the code base degradation and lost of knowledge about the code structure.&lt;/p&gt;</description>
+			</item>
+	</channel>
+</rss>

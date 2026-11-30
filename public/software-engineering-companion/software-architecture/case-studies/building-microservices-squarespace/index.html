@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html class="no-js" lang="en">
+<head><script src="/livereload.js?mindelay=10&amp;v=2&amp;port=1313&amp;path=livereload" data-no-instant defer></script>
+	<meta charset="UTF-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1">
+	<title>Building Microservices @Squarespace - António Rito Silva</title>
+	<script>(function(d,e){d[e]=d[e].replace("no-js","js");})(document.documentElement,"className");</script>
+	<meta name="description" content="">
+	<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+	<link rel="dns-prefetch" href="//fonts.googleapis.com">
+	<link rel="dns-prefetch" href="//fonts.gstatic.com">
+	<link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Open+Sans:400,400i,700">
+
+	<link rel="stylesheet" href="/css/style.css">
+	<link rel="stylesheet" href="/css/custom.css">
+
+	<link rel="shortcut icon" href="/favicon.ico">
+		
+</head>
+<body class="body">
+	<div class="container container--outer">
+		<header class="header">
+	<div class="container header__container">
+		
+	<div class="logo">
+		<a class="logo__link" href="/" title="António Rito Silva" rel="home">
+			<div class="logo__item logo__text">
+					<div class="logo__title">António Rito Silva</div>
+					
+				</div>
+		</a>
+	</div>
+		<div class="divider"></div>
+	</div>
+</header>
+		<div class="wrapper flex">
+			<div class="primary">
+			
+<main class="main" role="main">
+	<article class="post">
+		<header class="post__header">
+			<div class="post__parent" style="margin-bottom: 0.5rem; font-size: 0.9rem;">
+				<a href="/software-engineering-companion/software-architecture/case-studies/">&larr; Case studies</a>
+			</div>
+			<h1 class="post__title">Building Microservices @Squarespace</h1>
+				<div class="post__meta meta">
+<div class="meta__item-datetime meta__item">
+	<svg class="meta__icon icon icon-time" width="16" height="14" viewBox="0 0 30 28"><path d="M15 0a14 14 0 1 1 0 28 1 1 0 0 1 0-28m0 3a3 3 0 1 0 0 22 3 3 0 0 0 0-22m1 4h-2v8.4l6.8 4.4L22 18l-6-3.8z"/></svg><time class="meta__text" datetime="2017-11-10T00:00:00Z">November 10, 2017</time></div><div class="meta__item-git meta__item">
+  <a class="meta__link" href="https://github.com/antonioritosilva/antonioritosilva.github.io/commits/main/content/software-engineering-companion/software-architecture/case-studies/building-microservices-squarespace/index.md" target="_blank" rel="noopener">
+    View revision history &amp; diffs
+  </a>
+</div></div>
+		</header>
+		<div class="content post__content clearfix">
+			<p>Architectural analysis of <a href="https://www.infoq.com/profile/Franklin-Angulo">Franklin Angulo</a> presentation on <a href="https://www.infoq.com/presentations/sqarespace-microservices">Building Microservices @Squarespace</a></p>
+<p>The Squarespace Developer Platform enables developers to create fully custom websites and integrate them with 3rd party tools. Therefore, since Squarespace clients can write their own code, it triggers concerns about the impact that local problems may have on the complete platform. In order to avoid this undesirable behaviour, the Squarespace software architecture needs to fulfill the following availability scenario.</p>
+<ul>
+<li><strong>Source of Stimulus:</strong> Customized website</li>
+<li><strong>Stimulus:</strong> A fault in the code or operation of the website</li>
+<li><strong>Environment:</strong> Normal operation</li>
+<li><strong>Artifacts:</strong> Squarespace</li>
+<li><strong>Response:</strong> The impact is controled and managed in the shortest amount of time</li>
+<li><strong>Response Measure:</strong> Short time to detect faults and reduced impact on other websites</li>
+<li><strong>Tactic:</strong> Migrate from a monolith architecture to a microservices architecture</li>
+</ul>
+<p>The migration to a microservices architecture actually requires a revisit to this coarse grained scenario and look in detail at how to design a software architecture on top of which developers can customize their websites, taking advantage of the qualities provide by a microservices architecture while reducing and controling the inter-service impacts. The presentation by Franklin Angulo is about the architecture of a platform to develop microservices applications. Therefore, the main stakeholders are the developers of the microservices applications, which want to have a friendly environment where they can develop, test and run their applications, and the administrators of the Squarespace platform, which want to have the tools that help them to manage and control the interferences between the different microservices that are running in the platform. Note that the end users of the applications that run in the Squarespace platform are not direct stakeholders because the focus of the presentation is on the platform and not on the applications using it. On the other hand, due to the DevOps approach that is fostered by the microservices architecture, the developers are also administrators of their own applications once they are deployed, which means that some of the qualities the microservice cross-functional team require are the same as the required by the platform administrators, though in the scope of their own application. Anyway, for clarity, the stakeholders were divided by their role, administrators and developers, instead of by their organizational responsibilities, Squarespace platform and Squarespace applications.</p>
+<p>Starting by focusing on the qualities required by the Squarespace platform administrators, which are a refinement of the initial scenario, described above, the following scenario describes how a fault in a microservice should not compromise the entire platform due to the continuous allocation of resources without deallocating them.</p>
+<ul>
+<li><strong>Source of Stimulus:</strong> Microservice</li>
+<li><strong>Stimulus:</strong> A microservice does not respond to a request from another microservice</li>
+<li><strong>Environment:</strong> Normal operation</li>
+<li><strong>Artifacts:</strong> Squarespace platform</li>
+<li><strong>Response:</strong> The execution is not hold indefinitely, it either fails fast, fails silent or fallbacks, and it does not impact on the resources required by other requests that are being executed in the same server</li>
+<li><strong>Response Measure:</strong> No impact on the processing of other requests</li>
+<li><strong>Tactic:</strong> A set of tactics, from detect faults to preparation and repair, depending whether the solution is fail fast, fail silent or fallback.</li>
+</ul>
+<p>Another quality that is supported by the architecture is the possibility to dynamically redefine the sampling rate of logging, which can be expressed by the following modifiability scenario.</p>
+<ul>
+<li><strong>Source of Stimulus:</strong> Administrator</li>
+<li><strong>Stimulus:</strong> Change the tracing sample rate of a service per environment</li>
+<li><strong>Environment:</strong> Runtime</li>
+<li><strong>Artifacts:</strong> Distributed Tracing</li>
+<li><strong>Response:</strong> The sampling rate is changed</li>
+<li><strong>Response Measure:</strong> Immediately, without cost</li>
+<li><strong>Tactic:</strong> Defer binding</li>
+</ul>
+<p>From the perspective of the development of Squarespace applications, the architecture provides a set of software elements for the qualities of performance and testability. In what concerns performance, if a microservice requests services from several other microservices and there is not any data dependency between them, then this is a good candidate to use asynchronous invocations. The following performance scenario describes this quality.</p>
+<ul>
+<li><strong>Source of Stimulus:</strong> Microservice</li>
+<li><strong>Stimulus:</strong> Multiple data independent requests to other microservices</li>
+<li><strong>Environment:</strong> Normal operation</li>
+<li><strong>Artifacts:</strong> Squarespace application</li>
+<li><strong>Response:</strong> The processing of the requests occurs in less time than their sequential execution</li>
+<li><strong>Response Measure:</strong> The max of the latencies of each one of the requests plus an overhead</li>
+<li><strong>Tactic:</strong> Introduce concurrency by making the request invocations asynchronous</li>
+</ul>
+<p>Note that, although the scenario is expressed from the perspective of the Squarespace application, it actually could be described as the quality provided the Squarespace platform to support the design time modifiability that a Squarespace application has to change its performance capability by using the Asynchronous Request Execution connector of the platform. In general, the Squarespace platform can be seen as a middleware with a set of connectors that simplify the development of Squarespace applications.</p>
+<p>Another performance quality that it is provided by the platform to the application developers, is the possibility to split the load of a request between several instances of a microservice. The following performance scenario describes this quality.</p>
+<ul>
+<li><strong>Source of Stimulus:</strong> Microservice</li>
+<li><strong>Stimulus:</strong> A large number simultaneous requests are sent to a particular microservice type</li>
+<li><strong>Environment:</strong> Normal operation</li>
+<li><strong>Artifacts:</strong> Squarespace application</li>
+<li><strong>Response:</strong> The request are processed in uniform time</li>
+<li><strong>Response Measure:</strong> The latency should be constant, independently of the number of requests</li>
+<li><strong>Tactic:</strong> Maintain multiple copies of computation, by having several instances of a microservice and dividing the requests between them</li>
+</ul>
+<p>The use of several microservices instances and the use of a load balancer are the architectural solutions for the above scenario. Similarly to the previous scenario, it also represents a quality that is provided by the platform and that can be used by the application developers as a connector, the Client-Side Load Balancing.</p>
+<p>A known problem of the microservices architecture is its testability due to the distributed and asynchronous execution of the requests. To support their developers, the architecture of Squarespace platform has to fulfill the following testability scenario.</p>
+<ul>
+<li><strong>Source of Stimulus:</strong> Integration testers</li>
+<li><strong>Stimulus:</strong> Test a user request which requires the invocation of several microservices</li>
+<li><strong>Environment:</strong> Integration time</li>
+<li><strong>Artifacts:</strong> Squarespace application</li>
+<li><strong>Response:</strong> The request is executed and the trace of the request execution between the different microservices is captured</li>
+<li><strong>Response Measure:</strong> Reduced effort to capture the trace of the request execution and perform integration testing</li>
+<li><strong>Tactic:</strong> A specialized interface to log the invocations between microservices</li>
+</ul>
+<p>The Squarespace platform provides structured logging and distributed tracing capabilities that can be used by the application developers, which is based on the contextual information about a request that is passed during microservices invocation. Note that this same solution also fulfills an availability scenario for the platform administrators, which can use logging to detect faults in the Squarespace servers during operation.</p>
+
+		</div>
+	</article>
+</main>
+
+
+
+
+			</div>
+			
+		</div>
+		
+	</div>
+<script async defer src="/js/menu.js"></script>
+</body>
+</html>

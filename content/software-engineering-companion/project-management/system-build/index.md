@@ -3,7 +3,7 @@ title: "System Build"
 date: 2015-11-30
 ---
 
-https://www.youtube.com/watch?v=cdnTf74i\_E4
+{{< youtube cdnTf74i_E4 >}}
 
 The transformation of source code into execution code can either occur during development, because it is necessary to run the code to be tested, or during deployment, because a release is ready to go to production. The transformations consist of repetitive tasks with some levels of complexity, due to the number of variations usually associated with a build of a software artefact, [Variations in the Build of Software Artefacts](/books/index.php/Variations_in_the_Build_of_Software_Artefacts "Variations in the Build of Software Artefacts"). Therefore, it helps to automate the build process it in order to reduce errors and optimize the development.
 

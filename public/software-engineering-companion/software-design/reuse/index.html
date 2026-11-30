@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html class="no-js" lang="en">
+<head><script src="/livereload.js?mindelay=10&amp;v=2&amp;port=1313&amp;path=livereload" data-no-instant defer></script>
+	<meta charset="UTF-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1">
+	<title>Reuse - António Rito Silva</title>
+	<script>(function(d,e){d[e]=d[e].replace("no-js","js");})(document.documentElement,"className");</script>
+	<meta name="description" content="">
+	<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+	<link rel="dns-prefetch" href="//fonts.googleapis.com">
+	<link rel="dns-prefetch" href="//fonts.gstatic.com">
+	<link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Open+Sans:400,400i,700">
+
+	<link rel="stylesheet" href="/css/style.css">
+	<link rel="stylesheet" href="/css/custom.css">
+
+	<link rel="shortcut icon" href="/favicon.ico">
+		
+</head>
+<body class="body">
+	<div class="container container--outer">
+		<header class="header">
+	<div class="container header__container">
+		
+	<div class="logo">
+		<a class="logo__link" href="/" title="António Rito Silva" rel="home">
+			<div class="logo__item logo__text">
+					<div class="logo__title">António Rito Silva</div>
+					
+				</div>
+		</a>
+	</div>
+		<div class="divider"></div>
+	</div>
+</header>
+		<div class="wrapper flex">
+			<div class="primary">
+			
+<main class="main" role="main">
+	<article class="post">
+		<header class="post__header">
+			<div class="post__parent" style="margin-bottom: 0.5rem; font-size: 0.9rem;">
+				<a href="/software-engineering-companion/software-design/">&larr; Software Design</a>
+			</div>
+			<h1 class="post__title">Reuse</h1>
+				<div class="post__meta meta">
+<div class="meta__item-datetime meta__item">
+	<svg class="meta__icon icon icon-time" width="16" height="14" viewBox="0 0 30 28"><path d="M15 0a14 14 0 1 1 0 28 1 1 0 0 1 0-28m0 3a3 3 0 1 0 0 22 3 3 0 0 0 0-22m1 4h-2v8.4l6.8 4.4L22 18l-6-3.8z"/></svg><time class="meta__text" datetime="2015-12-01T00:00:00Z">December 01, 2015</time></div><div class="meta__item-git meta__item">
+  <a class="meta__link" href="https://github.com/antonioritosilva/antonioritosilva.github.io/commits/main/content/software-engineering-companion/software-design/reuse/index.md" target="_blank" rel="noopener">
+    View revision history &amp; diffs
+  </a>
+</div></div>
+		</header>
+		<div class="content post__content clearfix">
+			<div style="position: relative; padding-bottom: 56.25%; height: 0; overflow: hidden;">
+			<iframe allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share; fullscreen" loading="eager" referrerpolicy="strict-origin-when-cross-origin" src="https://www.youtube.com/embed/Gmpxpg4a7VY?autoplay=0&amp;controls=1&amp;end=0&amp;loop=0&amp;mute=0&amp;start=0" style="position: absolute; top: 0; left: 0; width: 100%; height: 100%; border:0;" title="YouTube video"></iframe>
+		</div>
+
+<p>Software use other software. There are several ways in which a software can be used. Any real software is built on top of libraries, e.g. collections, to avoid reinventing the wheel and focus on the problem at hand, or it executes on top of a virtual machine which provides a hardware independent execution environment, or it uses the services externally provided by a cloud to add value to its own services. Operating systems are one of the most reused software artefacts, all the programs that execute in a computer use the services provided by operating system.</p>
+<p>Due to the increasing need of software it is essencial to leverage on existing software. There are several approaches to reuse: libraries, frameworks, code generators, product-lines, services, and patterns.</p>
+<p>In the libraries approach, the software uses the software developed by another team through the invocation of an interface. The code being reused is bounded together with the code being developed in the final executable package. Collections are an example of libraries, which are part of most programming languages, and base their strength on good abstracts which fit the needs of most applications.</p>
+<p>Application frameworks define a generic structure that is extended by the application being developed. Frameworks follow the inversion of control principle, it is the framework code that calls the application-specific code. The execution starts in the framework code and executes the application specific-code according to the structure superimposed by the framework. Widely-used frameworks are the web frameworks which provide a generic software architecture for web applications. Examples of these frameworks for the web are <a href="https://www.djangoproject.com/">Django</a> for Python, <a href="http://rubyonrails.org/">Ruby on Rails</a> for Ruby, <a href="https://www.playframework.com/">Play</a> for Java and Scala, or <a href="http://docs.spring.io/spring/docs/current/spring-framework-reference/html/mvc.html">Spring MVC</a> for Java. These applications comply with the <a href="http://en.wikipedia.org/wiki/Model%E2%80%93view%E2%80%93controller">Model-View-Controler pattern</a> which proved to be a very successful model for this kind of applications.</p>
+<p>Code generators generate code given a description. The generated code is reused and adapted. For instance, consider the specification of a web-service using <a href="http://en.wikipedia.org/wiki/Web_Services_Description_Language">WSDL</a>. The generator is able to produce the code that enables the web-service to be invoked using the <a href="http://en.wikipedia.org/wiki/SOAP">SOAP</a> protocol. On the other hand, each web-service differs in terms of its name, and the type and number of parameters, which requires the generator to adapt the generation for each concrete specification. The code generation approach has become a very popular technique to the reuse of infrastructural code, like distributed communication and transactional management. To leverage on code generators, languages like Java provide annotations that can be used to inform the code generator about what needs to be generated.</p>
+<p>Code generation is also the main approach used in <a href="http://en.wikipedia.org/wiki/Domain-specific_language">domain-specific languages</a> and <a href="http://en.wikipedia.org/wiki/Model-driven_engineering">model-driven engineering</a>, which intend to reduce the number of transformations associated with the software development process by providing higher level languages that are closer to the problem domain and that are executable. Code generator are used to transforms these high level languages and models into executable code.</p>
+<p>Product-lines split the software artefact into a set of modules that can be assembled to produce slightly different products. This is also called a family of products, where several variations of the product are supported. Any product of a product family reuses some common modules and assembles them with the modules that provide the specific variations. An operating system can be seen as a product-family, because it has to execute on different hardware architectures, and/or in 32 or 64 bit machines. Product-lines require complex <a href="/software-engineering-companion/project-management/" title="Project Management">software configuration and software build</a> strategies to manage the different versions of each module and all their consistent combinations.</p>
+<p>Services are &ldquo;executable and independently deployed libraries&rdquo;. A software system can use, during its execution, the services provided by another executing system. Reuse occurs because the service can be shared. The integration of &ldquo;use of the code&rdquo; with &ldquo;use of the process that executes the code&rdquo; is one of the driving forces of the cloud and it is responsible for new business models for software like pay-per-use. For instance <a href="https://www.paypal.com/pt/webapps/mpp/home">Paypal</a> is a company that provides services to be used by other applications. Another popular shared service is authentication, an increasing number of applications are integrating their authentication with cloud services provided by third-party companies like Facebook or Google.</p>
+<p>Patterns are descriptions of solutions for recurring problems. Patterns describe knowledge that can be reused by developers and which is twofold, knowledge of the problem and knowledge of the solution. Although not used as an execution artefact, this kind of reuse establishes a common language of best practices that is shared among the members of a community.</p>
+<p>All approaches to reuse need to be based on a set of good abstractions that cover the different use needs. Additionally, they should provide adaptation mechanisms to promote the use in a larger number of situations. The adaptation techniques may differ according to the reuse approaches. Libraries base their adaptation on the parameterization of the interface, the abstraction is customized by giving different values to the interface parameters. Application frameworks explore the use of inheritance by defining hook methods where the application-specific code is invoked from framework code. These hook methods are part of abstract classes which can be extended, adapted, to the application-specific needs. Code generators have more powerful mechanisms of adaptation because they can be defined at an higher level. Adaptation is achieved by writing sentences using the domain specific-language or designing models, which has a certain level of independence of the reused code and has the advantage that the generated code does not need to be human readable. Product-lines have different implementations for some of the modules and define different builds for each product instance of the product family. However, it is also possible to assemble the modules during runtime but is it not a frequent requirement. It does not make sense that an executing operating system change from a 32 bit to a 64 bit architecture. Services implement interfaces that are published in registries where clients can search them. Since clients are not dependent on a specific service interface they can adapt to the provided interface. Clients adaptation can take advantage of the published interface if it includes, besides the signature, meta-information about the quality of the provided service.</p>
+<h3 id="annotated-reading">Annotated Reading</h3>
+<p>(1) <a href="https://www.drdobbs.com/a-uml-testing-framework/184415674">JUnit</a> and <a href="http://junit.sourceforge.net/doc/cookstour/cookstour.htm">JUnit A Cook&rsquo;s Tour</a></p>
+<ul>
+<li>What is the JUnit framework and How it was designed</li>
+</ul>
+<div style="position: relative; padding-bottom: 56.25%; height: 0; overflow: hidden;">
+			<iframe allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share; fullscreen" loading="eager" referrerpolicy="strict-origin-when-cross-origin" src="https://www.youtube.com/embed/-ARCXn8TMzE?autoplay=0&amp;controls=1&amp;end=0&amp;loop=0&amp;mute=0&amp;start=0" style="position: absolute; top: 0; left: 0; width: 100%; height: 100%; border:0;" title="YouTube video"></iframe>
+		</div>
+
+<div style="position: relative; padding-bottom: 56.25%; height: 0; overflow: hidden;">
+			<iframe allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share; fullscreen" loading="eager" referrerpolicy="strict-origin-when-cross-origin" src="https://www.youtube.com/embed/SEz7xtAzqxQ?autoplay=0&amp;controls=1&amp;end=0&amp;loop=0&amp;mute=0&amp;start=0" style="position: absolute; top: 0; left: 0; width: 100%; height: 100%; border:0;" title="YouTube video"></iframe>
+		</div>
+
+<p>(2)</p>
+
+		</div>
+	</article>
+</main>
+
+
+
+
+			</div>
+			
+		</div>
+		
+	</div>
+<script async defer src="/js/menu.js"></script>
+</body>
+</html>

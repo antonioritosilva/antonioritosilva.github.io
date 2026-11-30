@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html class="no-js" lang="en">
+<head><script src="/livereload.js?mindelay=10&amp;v=2&amp;port=1313&amp;path=livereload" data-no-instant defer></script>
+	<meta charset="UTF-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1">
+	<title>Testing, a Pervasive Activity - António Rito Silva</title>
+	<script>(function(d,e){d[e]=d[e].replace("no-js","js");})(document.documentElement,"className");</script>
+	<meta name="description" content="">
+	<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+	<link rel="dns-prefetch" href="//fonts.googleapis.com">
+	<link rel="dns-prefetch" href="//fonts.gstatic.com">
+	<link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Open+Sans:400,400i,700">
+
+	<link rel="stylesheet" href="/css/style.css">
+	<link rel="stylesheet" href="/css/custom.css">
+
+	<link rel="shortcut icon" href="/favicon.ico">
+		
+</head>
+<body class="body">
+	<div class="container container--outer">
+		<header class="header">
+	<div class="container header__container">
+		
+	<div class="logo">
+		<a class="logo__link" href="/" title="António Rito Silva" rel="home">
+			<div class="logo__item logo__text">
+					<div class="logo__title">António Rito Silva</div>
+					
+				</div>
+		</a>
+	</div>
+		<div class="divider"></div>
+	</div>
+</header>
+		<div class="wrapper flex">
+			<div class="primary">
+			
+<main class="main" role="main">
+	<article class="post">
+		<header class="post__header">
+			<div class="post__parent" style="margin-bottom: 0.5rem; font-size: 0.9rem;">
+				<a href="/software-engineering-companion/verification-and-validation/">&larr; Verification and Validation</a>
+			</div>
+			<h1 class="post__title">Testing, a Pervasive Activity</h1>
+				<div class="post__meta meta">
+<div class="meta__item-datetime meta__item">
+	<svg class="meta__icon icon icon-time" width="16" height="14" viewBox="0 0 30 28"><path d="M15 0a14 14 0 1 1 0 28 1 1 0 0 1 0-28m0 3a3 3 0 1 0 0 22 3 3 0 0 0 0-22m1 4h-2v8.4l6.8 4.4L22 18l-6-3.8z"/></svg><time class="meta__text" datetime="2015-12-01T00:00:00Z">December 01, 2015</time></div><div class="meta__item-git meta__item">
+  <a class="meta__link" href="https://github.com/antonioritosilva/antonioritosilva.github.io/commits/main/content/software-engineering-companion/verification-and-validation/testing-a-pervasive-activity/index.md" target="_blank" rel="noopener">
+    View revision history &amp; diffs
+  </a>
+</div></div>
+		</header>
+		<div class="content post__content clearfix">
+			<p>Testing interplays with other stages of the software engineering process. In particular, due to test-first approaches the testing activities are pervasive. Test-first, as a specification activity, intertwines the problem definition with solution coding. Test-driven development, which adds code refactorings to the equation, intertwines coding with software design. Actually, it turns software design into a reverse engineering activity, where patterns are discovered and created from the existing code.</p>
+<p>When testing a large system a divide-and-conquer approach should be followed: test the modules in isolation before testing them together, which is called unit testing. This way, when the integration tests occur, the modules are robust enough such that the assessment can focus on the interactions between units. Due to the interactions between modules it is necessary to identify those modules that do not depend on any other to test them first, and then test the modules that use them. This is the bottom-up approach to testing, where the unit test of a module includes the integration testing with the modules it uses.</p>
+<p>However, bottom-up integration testing delays the testing of a module until all the modules it uses are implemented and tested. There are two situations where this is a drawback: (1) it delays the testing of the system functionalities, because they require the implementation of all modules; (2) it creates a development dependency constraint between teams developing modules that have dependencies, because unit testing of a module cannot start until the modules it depends on are finished and tested. If a test-first approach to development is followed, situation (2) also hinders the development of a module, not only its testing.</p>
+<p><a href="http://en.wikipedia.org/wiki/Test_double">Test doubles</a> is a technique that supports the test in isolation of a module by creating doubles of the modules it uses. These doubles have the minimal behavior required by the module under test. There are several techniques to implement test doubles. Stubs and mocks are the techniques more frequently used. The former is an object that implements the minimal set of functionality necessary for the test cases. It can be seen a prototype which state is used in the test asserts. Mock objects describe the behavior the module under test expects and the test verification is done by comparing the declared expected invocations with the log of actual invocations. The differences between these two types of test doubles are described in detail in <a href="http://martinfowler.com/articles/mocksArentStubs.html">Mocks are not Stubs</a>.</p>
+<p>The use of test doubles impacts on the development of software because it allows a module to be developed and tested without requiring the development and test of the modules it uses. Before test doubles it was possible to have several teams working simultaneously due to the definition of interfaces between them but they had to delay the testing of the models and could not follow a test-first approach. Test doubles foster the use of testing in any stage of the development process. For instance, <a href="http://en.wikipedia.org/wiki/Iterative_design#Iterative_design_use">Iterative Design</a> can focus the prototype on the aspects being analyzed and delay the implementation of the non-crucial modules, the user interface is implemented while the business logic is mocked.</p>
+
+		</div>
+	</article>
+</main>
+
+
+
+
+			</div>
+			
+		</div>
+		
+	</div>
+<script async defer src="/js/menu.js"></script>
+</body>
+</html>

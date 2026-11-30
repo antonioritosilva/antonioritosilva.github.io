@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html class="no-js" lang="en">
+<head><script src="/livereload.js?mindelay=10&amp;v=2&amp;port=1313&amp;path=livereload" data-no-instant defer></script>
+	<meta charset="UTF-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1">
+	<title>The Journey to Microservices from a Startup Perspective - António Rito Silva</title>
+	<script>(function(d,e){d[e]=d[e].replace("no-js","js");})(document.documentElement,"className");</script>
+	<meta name="description" content="">
+	<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+	<link rel="dns-prefetch" href="//fonts.googleapis.com">
+	<link rel="dns-prefetch" href="//fonts.gstatic.com">
+	<link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Open+Sans:400,400i,700">
+
+	<link rel="stylesheet" href="/css/style.css">
+	<link rel="stylesheet" href="/css/custom.css">
+
+	<link rel="shortcut icon" href="/favicon.ico">
+		
+</head>
+<body class="body">
+	<div class="container container--outer">
+		<header class="header">
+	<div class="container header__container">
+		
+	<div class="logo">
+		<a class="logo__link" href="/" title="António Rito Silva" rel="home">
+			<div class="logo__item logo__text">
+					<div class="logo__title">António Rito Silva</div>
+					
+				</div>
+		</a>
+	</div>
+		<div class="divider"></div>
+	</div>
+</header>
+		<div class="wrapper flex">
+			<div class="primary">
+			
+<main class="main" role="main">
+	<article class="post">
+		<header class="post__header">
+			<div class="post__parent" style="margin-bottom: 0.5rem; font-size: 0.9rem;">
+				<a href="/software-engineering-companion/software-architecture/case-studies/">&larr; Case studies</a>
+			</div>
+			<h1 class="post__title">The Journey to Microservices from a Startup Perspective</h1>
+				<div class="post__meta meta">
+<div class="meta__item-datetime meta__item">
+	<svg class="meta__icon icon icon-time" width="16" height="14" viewBox="0 0 30 28"><path d="M15 0a14 14 0 1 1 0 28 1 1 0 0 1 0-28m0 3a3 3 0 1 0 0 22 3 3 0 0 0 0-22m1 4h-2v8.4l6.8 4.4L22 18l-6-3.8z"/></svg><time class="meta__text" datetime="2017-11-09T00:00:00Z">November 09, 2017</time></div><div class="meta__item-git meta__item">
+  <a class="meta__link" href="https://github.com/antonioritosilva/antonioritosilva.github.io/commits/main/content/software-engineering-companion/software-architecture/case-studies/the-journey-to-microservices-from-a-startup-perspective/index.md" target="_blank" rel="noopener">
+    View revision history &amp; diffs
+  </a>
+</div></div>
+		</header>
+		<div class="content post__content clearfix">
+			<p>Architectural analysis of <a href="https://www.infoq.com/profile/Susanne-Kaiser">Susanne Kaiser</a> presentation, <a href="http://www.infoq.com/presentations/startup-microservices">The Journey to Microservices from a Startup Perspective</a>.</p>
+<p>Just Social is an application that fully integrates collaboration and communication in organizations by providing functionalities for social network, document sharing, task management and real-time collaboration.</p>
+<p>The developer stakeholders want to evolve and change the system in a timely manner, modifiability quality, in order to achieve a time to market quality. This business quality is raised by the Just Social business managers, which are also relevant architectural stakeholders.</p>
+<p>The presentation can be described according to two different perspectives: the architectural steps taken to migrate from a monolith to a microservices architecture; and the qualities of the system that are provided by the microservices architecture. To have a more concrete idea on how these two perspectives differ we compare two modifiability scenarios, one for each perspective.</p>
+<p>Considering the quality of modifiability a scenario that describes the architectural migration is</p>
+<ul>
+<li><strong>Source of Stimulus:</strong> Developers</li>
+<li><strong>Stimulus:</strong> Extract web interface for a microservice from the monolith</li>
+<li><strong>Environment:</strong> Design time</li>
+<li><strong>Artifacts:</strong> Just Social (Monolith)</li>
+<li><strong>Response:</strong> The modification is made, tested and deployed, minimizing the number of errors</li>
+<li><strong>Response Measure:</strong> Amount of time to make the modification, number of errors, preservation of the original behaviour of the system (concrete values not specified in the presentation)</li>
+<li><strong>Tactic:</strong> Increase semantic coherence, because it increases the coherence of the web interface, and encapsulate, because the access to business logic in the monolith is done through a REST API</li>
+</ul>
+<p>On the other hand, a modifiability scenario that highlights the advantage of using a microservices architecture</p>
+<ul>
+<li><strong>Source of Stimulus:</strong> Developers</li>
+<li><strong>Stimulus:</strong> Add a new feature</li>
+<li><strong>Environment:</strong> Design time</li>
+<li><strong>Artifacts:</strong> Just Social</li>
+<li><strong>Response:</strong> The modification is made, tested and deployed requiring reduced coordination between the different team members</li>
+<li><strong>Response Measure:</strong> Amount of time to make the modification, number of errors such that it can be done from a time to market business perspective (concrete values not specified in the presentation)</li>
+<li><strong>Tactic:</strong> Increase semantic coherence, because the system is split in a set of independent responsibilities</li>
+</ul>
+<p>Therefore, the first scenario artifact is the monolith and the scenario states the quality of modifiability, change the architecture and while reducing the number of possible errors, whereas the second scenario artifact is the microservices system and highlights the reduced impact the add of a feature has on other microservices.</p>
+<p>Following this distinction, and in what concerns the migration perspective, two similar modifiability scenarios can be written for the migration of, respectively, the business  logic and the data storage. An additional quality involved in the migration process is interoperability between what remains of the monolith and the microservices that were extracted. The need for interoperability is due to the fact that some of the business logic that remains in the monolith is coupled with the business logic that migrated to the new microservice.</p>
+<ul>
+<li><strong>Source of Stimulus:</strong> Monolith</li>
+<li><strong>Stimulus:</strong> Monolith business logic requires the business logic that migrates to the microservice</li>
+<li><strong>Environment:</strong> Known prior to runtime</li>
+<li><strong>Artifacts:</strong> Monolith and microservice</li>
+<li><strong>Response:</strong> The business logic in the microservice is processed on behalf of the monolith</li>
+<li><strong>Response Measure:</strong> The information is correctly processed</li>
+<li><strong>Tactic:</strong> Tailor interface</li>
+</ul>
+<p>The architectural solution implies the definition of a REST API in the microservice that is accessed by the monolith business logic.</p>
+<p>In the other hand, the other qualities that were addressed in the presentation associated with the microservices system were: usability and security.</p>
+<p>A scenario for the usability quality is</p>
+<ul>
+<li><strong>Source of Stimulus:</strong> End user</li>
+<li><strong>Stimulus:</strong> End user uses the system while continuous feature amendments occur</li>
+<li><strong>Environment:</strong> Runtime</li>
+<li><strong>Artifacts:</strong> Just Social</li>
+<li><strong>Response:</strong> The system is intuitive to use and the number of errors are minimal</li>
+<li><strong>Response Measure:</strong> Number of errors (concrete values not specified in the presentation)</li>
+<li><strong>Tactic:</strong> There isn&rsquo;t an architectural solution, because by modularizing the user interfaces they are changed less frequently, it may occur only when the microservice is changed</li>
+</ul>
+<p>The relevant aspect of this scenario is that there isn&rsquo;t a usability architectural solution to achieve better usability, it was, actually, a side-effect of the modularization, resulting from the decomposition into microservices.</p>
+<p>The security quality was addressed in term of authorization, as described in the following scenario</p>
+<ul>
+<li><strong>Stimulus:</strong> Unauthorized attempts to access a domain object</li>
+<li><strong>Environment:</strong> Fully operational</li>
+<li><strong>Artifacts:</strong> Domain object which is contained in a microservice</li>
+<li><strong>Response:</strong> The domain object is protected from anauthorized access</li>
+<li><strong>Response Measure:</strong> The system is not compromised</li>
+<li><strong>Tactic:</strong> Authorize actors</li>
+</ul>
+<p>As a consequence, they implemented a decentralized authorization mechanism, where authorization data is kept together with the domain data. However, this architectural solution has two drawbacks, (1) the degradation of performance for changes to the authorization data, because the authorization of a request needs to use the authorization data of domain objects which belong to different microservices, which result in an communication overhead between them in order to synchronize the replicated authorization data, and (2) the increase on the modifiability cost, because the authorization logic is implemented at every microservice and whenever it changes it is necessary to change it in all microservices which results in tight coupling between microservices. Considering (1) and (2) as scenarios, the solution uses two tactics, reduce overhead by not replicating the authorization data, and increase semantic coherence by centralizing the authorization mechanism. After this architectural change they got an overhead in the communication over the network for authorization verification and the centralized solution became a single point of failure. Note, however, that a passive redundancy tactic can be applied for the second issue.</p>
+<p>There wasn&rsquo;t described any impact of downgrading to eventual consistency.</p>
+
+		</div>
+	</article>
+</main>
+
+
+
+
+			</div>
+			
+		</div>
+		
+	</div>
+<script async defer src="/js/menu.js"></script>
+</body>
+</html>

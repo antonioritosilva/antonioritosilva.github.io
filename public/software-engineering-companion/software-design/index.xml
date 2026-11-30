@@ -1,0 +1,59 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+	<channel>
+		<title>Software Design on António Rito Silva</title>
+		<link>http://localhost:1313/software-engineering-companion/software-design/</link>
+		<description>Recent content in Software Design on António Rito Silva</description>
+		<generator>Hugo</generator>
+		<language>en-us</language>
+		
+		
+		
+		
+			<lastBuildDate>Tue, 01 Dec 2015 00:00:00 +0000</lastBuildDate>
+		
+			<atom:link href="http://localhost:1313/software-engineering-companion/software-design/index.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title>Design as Process</title>
+				<link>http://localhost:1313/software-engineering-companion/software-design/design-as-process/</link>
+				<pubDate>Tue, 01 Dec 2015 00:00:00 +0000</pubDate>
+				<guid>http://localhost:1313/software-engineering-companion/software-design/design-as-process/</guid>
+				<description>&lt;div style=&#34;position: relative; padding-bottom: 56.25%; height: 0; overflow: hidden;&#34;&gt;&#xA;&#x9;&#x9;&#x9;&lt;iframe allow=&#34;accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share; fullscreen&#34; loading=&#34;eager&#34; referrerpolicy=&#34;strict-origin-when-cross-origin&#34; src=&#34;https://www.youtube.com/embed/g19X6fb123k?autoplay=0&amp;amp;controls=1&amp;amp;end=0&amp;amp;loop=0&amp;amp;mute=0&amp;amp;start=0&#34; style=&#34;position: absolute; top: 0; left: 0; width: 100%; height: 100%; border:0;&#34; title=&#34;YouTube video&#34;&gt;&lt;/iframe&gt;&#xA;&#x9;&#x9;&lt;/div&gt;&#xA;&#xA;&lt;p&gt;The design is also a process, the set of activities that produce the structure called design. This process is responsible to create the structure that is a solution to the set of requirements. So, design as a process defines the bridge between the problem space, the requirements, and the solution space, the structure of the code, such that the latter satisfies the former. There are two perspectives on how the process should occur: a top-down perspective and a bottom-up perspective.&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>Design as Structure</title>
+				<link>http://localhost:1313/software-engineering-companion/software-design/design-as-structure/</link>
+				<pubDate>Tue, 01 Dec 2015 00:00:00 +0000</pubDate>
+				<guid>http://localhost:1313/software-engineering-companion/software-design/design-as-structure/</guid>
+				<description>&lt;div style=&#34;position: relative; padding-bottom: 56.25%; height: 0; overflow: hidden;&#34;&gt;&#xA;&#x9;&#x9;&#x9;&lt;iframe allow=&#34;accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share; fullscreen&#34; loading=&#34;eager&#34; referrerpolicy=&#34;strict-origin-when-cross-origin&#34; src=&#34;https://www.youtube.com/embed/s7y9OqwOsdk?autoplay=0&amp;amp;controls=1&amp;amp;end=0&amp;amp;loop=0&amp;amp;mute=0&amp;amp;start=0&#34; style=&#34;position: absolute; top: 0; left: 0; width: 100%; height: 100%; border:0;&#34; title=&#34;YouTube video&#34;&gt;&lt;/iframe&gt;&#xA;&#x9;&#x9;&lt;/div&gt;&#xA;&#xA;&lt;p&gt;The main quality associated with a good design is modifiability: How easy it is to change the code. Modifiability can be measured in terms the propagation and locality of changes. When it is necessary to modify a module whether it is possible to keep all the changes confined to the module under change or it is also necessary to modify the modules that depend on it.&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>Interfaces and Abstractions</title>
+				<link>http://localhost:1313/software-engineering-companion/software-design/interfaces-and-abstractions/</link>
+				<pubDate>Tue, 01 Dec 2015 00:00:00 +0000</pubDate>
+				<guid>http://localhost:1313/software-engineering-companion/software-design/interfaces-and-abstractions/</guid>
+				<description>&lt;div style=&#34;position: relative; padding-bottom: 56.25%; height: 0; overflow: hidden;&#34;&gt;&#xA;&#x9;&#x9;&#x9;&lt;iframe allow=&#34;accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share; fullscreen&#34; loading=&#34;eager&#34; referrerpolicy=&#34;strict-origin-when-cross-origin&#34; src=&#34;https://www.youtube.com/embed/L_Tx2MvegIU?autoplay=0&amp;amp;controls=1&amp;amp;end=0&amp;amp;loop=0&amp;amp;mute=0&amp;amp;start=0&#34; style=&#34;position: absolute; top: 0; left: 0; width: 100%; height: 100%; border:0;&#34; title=&#34;YouTube video&#34;&gt;&lt;/iframe&gt;&#xA;&#x9;&#x9;&lt;/div&gt;&#xA;&#xA;&lt;p&gt;It is not difficult to state the good principles of design but identifying the right abstractions that really support low coupling and high cohesion is not easy and may take a long time. For instance, although most programming languages use the same abstractions to implement their collections libraries, the identification of the right abstraction took several years and experiments in different programming languages.&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>Refactoring</title>
+				<link>http://localhost:1313/software-engineering-companion/software-design/refactoring/</link>
+				<pubDate>Tue, 01 Dec 2015 00:00:00 +0000</pubDate>
+				<guid>http://localhost:1313/software-engineering-companion/software-design/refactoring/</guid>
+				<description>&lt;div style=&#34;position: relative; padding-bottom: 56.25%; height: 0; overflow: hidden;&#34;&gt;&#xA;&#x9;&#x9;&#x9;&lt;iframe allow=&#34;accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share; fullscreen&#34; loading=&#34;eager&#34; referrerpolicy=&#34;strict-origin-when-cross-origin&#34; src=&#34;https://www.youtube.com/embed/J-1o5aF-0oc?autoplay=0&amp;amp;controls=1&amp;amp;end=0&amp;amp;loop=0&amp;amp;mute=0&amp;amp;start=0&#34; style=&#34;position: absolute; top: 0; left: 0; width: 100%; height: 100%; border:0;&#34; title=&#34;YouTube video&#34;&gt;&lt;/iframe&gt;&#xA;&#x9;&#x9;&lt;/div&gt;&#xA;&#xA;&lt;p&gt;For years the cost of change in software development was considered to increase exponentially with how late it occurs during the development process. Due to this believe the methodologies have promoted an extensive and detailed requirements engineering phase such that the development team is not surprised by the need to change the code during development. Write it once, never need to change it, was the wanted rule. Besides requirements also the design of the system was done upfront to avoid changes of the code structure late in the project. As a result &lt;a href=&#34;http://en.wikipedia.org/wiki/Analysis_paralysis&#34;&gt;analysis paralysis&lt;/a&gt; is a negative behaviour associated with the desire to make the correct decisions before the implementation starts.&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>Reuse</title>
+				<link>http://localhost:1313/software-engineering-companion/software-design/reuse/</link>
+				<pubDate>Tue, 01 Dec 2015 00:00:00 +0000</pubDate>
+				<guid>http://localhost:1313/software-engineering-companion/software-design/reuse/</guid>
+				<description>&lt;div style=&#34;position: relative; padding-bottom: 56.25%; height: 0; overflow: hidden;&#34;&gt;&#xA;&#x9;&#x9;&#x9;&lt;iframe allow=&#34;accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share; fullscreen&#34; loading=&#34;eager&#34; referrerpolicy=&#34;strict-origin-when-cross-origin&#34; src=&#34;https://www.youtube.com/embed/Gmpxpg4a7VY?autoplay=0&amp;amp;controls=1&amp;amp;end=0&amp;amp;loop=0&amp;amp;mute=0&amp;amp;start=0&#34; style=&#34;position: absolute; top: 0; left: 0; width: 100%; height: 100%; border:0;&#34; title=&#34;YouTube video&#34;&gt;&lt;/iframe&gt;&#xA;&#x9;&#x9;&lt;/div&gt;&#xA;&#xA;&lt;p&gt;Software use other software. There are several ways in which a software can be used. Any real software is built on top of libraries, e.g. collections, to avoid reinventing the wheel and focus on the problem at hand, or it executes on top of a virtual machine which provides a hardware independent execution environment, or it uses the services externally provided by a cloud to add value to its own services. Operating systems are one of the most reused software artefacts, all the programs that execute in a computer use the services provided by operating system.&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>Teams, Interfaces, and Tests</title>
+				<link>http://localhost:1313/software-engineering-companion/software-design/teams-interfaces-and-tests/</link>
+				<pubDate>Tue, 01 Dec 2015 00:00:00 +0000</pubDate>
+				<guid>http://localhost:1313/software-engineering-companion/software-design/teams-interfaces-and-tests/</guid>
+				<description>&lt;p&gt;The identification of modules and the definition of their interfaces to allow the concurrent development of the modules is another goal of design. Interfaces define borders that allow the concurrent engineering of systems, where developers and teams can work in parallel. The interface defines a common language that is shared by the different teams, this common language reduces the vocabulary that is used inside the module. Within a team the members share the module common language, among teams it is only necessary to share the interface language which reduces the complexity of the communication flowing between the teams.&lt;/p&gt;</description>
+			</item>
+	</channel>
+</rss>

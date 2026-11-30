@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html class="no-js" lang="en">
+<head><script src="/livereload.js?mindelay=10&amp;v=2&amp;port=1313&amp;path=livereload" data-no-instant defer></script>
+	<meta charset="UTF-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1">
+	<title> - António Rito Silva</title>
+	<script>(function(d,e){d[e]=d[e].replace("no-js","js");})(document.documentElement,"className");</script>
+	<meta name="description" content="">
+	<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+	<link rel="dns-prefetch" href="//fonts.googleapis.com">
+	<link rel="dns-prefetch" href="//fonts.gstatic.com">
+	<link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Open+Sans:400,400i,700">
+
+	<link rel="stylesheet" href="/css/style.css">
+	<link rel="stylesheet" href="/css/custom.css">
+
+	<link rel="shortcut icon" href="/favicon.ico">
+		
+</head>
+<body class="body">
+	<div class="container container--outer">
+		<header class="header">
+	<div class="container header__container">
+		
+	<div class="logo">
+		<a class="logo__link" href="/" title="António Rito Silva" rel="home">
+			<div class="logo__item logo__text">
+					<div class="logo__title">António Rito Silva</div>
+					
+				</div>
+		</a>
+	</div>
+		<div class="divider"></div>
+	</div>
+</header>
+		<div class="wrapper flex">
+			<div class="primary">
+			
+<main class="main" role="main">
+	<article class="post">
+		<header class="post__header">
+			<div class="post__parent" style="margin-bottom: 0.5rem; font-size: 0.9rem;">
+				<a href="/software-engineering-companion/software-architecture/">&larr; Software Architecture</a>
+			</div>
+			<h1 class="post__title"></h1>
+				<div class="post__meta meta"><div class="meta__item-git meta__item">
+  <a class="meta__link" href="https://github.com/antonioritosilva/antonioritosilva.github.io/commits/main/content/software-engineering-companion/software-architecture/annotated-reading/index.md" target="_blank" rel="noopener">
+    View revision history &amp; diffs
+  </a>
+</div></div>
+		</header>
+		<div class="content post__content clearfix">
+			<p>(1) <a href="https://blog.twitter.com/2014/building-a-complete-tweet-index">Building a complete Tweet index</a> by Twitter Team</p>
+<ul>
+<li>On the application of the pipe-and-filter architectural pattern to build a system that processes a stream of hundreds of billions of Tweets.</li>
+</ul>
+<p>(2) <a href="https://blog.twitter.com/2015/handling-five-billion-sessions-a-day-in-real-time">Handling five billion sessions a day – in real time</a> by Twitter Team</p>
+<ul>
+<li>The description of a software architecture for a reliable and highly performant system.</li>
+</ul>
+<p>(3) <a href="http://martinfowler.com/bliki/DataLake.html">Data Lake</a> by Martin Fowler</p>
+<ul>
+<li>Looking at big data from a software engineering perspective</li>
+<li>Some requirements:
+<ul>
+<li>Never loose data, which means that it should not be filtered, aggregated or cleaned.</li>
+<li>Separate operational from analytical systems, data is immutable and operational systems should not communicated through the lake</li>
+<li>Separate competences, data scientist work on the lake and specialized applications are built on the lake shore</li>
+<li>Security (confidentially) of the data in the lake is an open problem</li>
+</ul>
+</li>
+</ul>
+<p>(4) <a href="http://martinfowler.com/articles/microservices.html">Microservices</a> by Martin Fowler</p>
+<ul>
+<li>Small services can be implemented using different languages and can be independently deployed</li>
+<li>It is easier to enforce visibility restrictions because another microservice can only access the microservice published interface. Most programming languages have flaws in terms of restriction of visibility, the modularity constructs do not allow several levels of encapsulation</li>
+<li>A development team can be in charge of a microservice, which assigns the full lifecycle of the service to a single team and reduces communication between teams, cross-functional teams</li>
+<li>Interesting the distinction from event bus based systems</li>
+<li>The use transactionless coordination between services require the explicit management of consistency by developers</li>
+<li>Due to the increase of the types of failures it is necessary to have sophisticated monitoring</li>
+</ul>
+<p>(5) <a href="http://martinfowler.com/articles/refactoring-dependencies.html">Refactoring Module Dependencies</a> by Martin Fowler</p>
+<ul>
+<li>A set of mechanisms that allow defer binding of modules, namely Service Locator and Dependency Injection</li>
+</ul>
+<p>(6) <a href="http://martinfowler.com/articles/feature-toggles.html">Feature Toggles</a> by Martin Fowler</p>
+<ul>
+<li>On the modifiability quality and the defer binding tactic. It discusses the different “business” contexts where this tactic can be applied when dealing with the support of variations of a feature.</li>
+<li>Discusses some implementations of defer binding by applying techniques like inversion of control, strategies, and factories.</li>
+</ul>
+<p>(7) <a href="http://martinfowler.com/articles/serverless.html">Serverless Architectures</a> by Mike Roberts, and <a href="http://martinfowler.com/bliki/Serverless.html">Serverless</a> by Badri Janakiraman</p>
+<ul>
+<li>An architecture which supports stateless, short duration, services</li>
+<li>An alternative platform for microservices which, instead of platform as a service (PaaS), provides a completely transparent support of scalability and elasticity, and it also differs from Software as a Service (SaaS) being referred as Function as a Service (FaaS), see previous bullet</li>
+<li>Development and Unit testing become harder</li>
+</ul>
+<h4 id="other-systems">Other systems</h4>
+<ul>
+<li>
+<p><a href="http://www.benstopford.com/2015/04/28/elements-of-scale-composing-and-scaling-data-platforms/">Elements Of Scale: Composing And Scaling Data Platforms</a> by Ben Stopford</p>
+</li>
+<li>
+<p><a href="http://www.infoq.com/presentations/Scale-at-Facebook">Scale at Facebook</a></p>
+</li>
+</ul>
+
+		</div>
+	</article>
+</main>
+
+
+
+
+			</div>
+			
+		</div>
+		
+	</div>
+<script async defer src="/js/menu.js"></script>
+</body>
+</html>
