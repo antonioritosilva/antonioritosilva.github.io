@@ -1,4 +1,5 @@
-baseURL = "https://antonioritosilva.org/"
+baseURL = "https://antonioritosilva.github.io/"
+relativeURLs = true
 locale = "en-us"
 title = "António Rito Silva"
 theme = "mainroad"
