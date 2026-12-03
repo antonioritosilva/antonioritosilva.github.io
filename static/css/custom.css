@@ -5,9 +5,27 @@ body {
   color: #1a1a1a;
 }
 
-h1, h2, h3, h4, .logo__title, .menu__link {
+h1, h2, h3, h4, .menu__link {
   font-family: 'Montserrat', -apple-system, sans-serif;
   font-weight: 700;
+}
+
+.logo {
+  display: block;
+  width: 100%;
+  text-align: right;
+}
+
+.logo__link {
+  display: block;
+  text-align: right;
+}
+
+.logo__title {
+  font-family: 'Montserrat', -apple-system, sans-serif;
+  font-weight: 700;
+  text-transform: none;
+  text-align: right;
 }
 
 .content a {
