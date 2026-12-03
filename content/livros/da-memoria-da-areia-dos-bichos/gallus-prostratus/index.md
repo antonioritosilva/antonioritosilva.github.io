@@ -1,4 +1,6 @@
 ---
+aliases:
+- /da-memoria-da-areia-dos-bichos/gallus-prostratus/
 title: "Gallus Prostratus"
 date: 2024-02-04
 ---

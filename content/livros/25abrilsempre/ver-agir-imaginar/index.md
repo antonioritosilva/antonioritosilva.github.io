@@ -1,4 +1,6 @@
 ---
+aliases:
+- /25abrilsempre/ver-agir-imaginar/
 title: "Ver, agir, imaginar"
 date: 2021-12-19
 ---

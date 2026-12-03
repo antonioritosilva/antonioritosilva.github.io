@@ -1,4 +1,6 @@
 ---
+aliases:
+- /25abrilsempre/plosaires-zalo/
 title: "plosAires – Zalo"
 date: 2017-10-28
 ---

@@ -1,4 +1,6 @@
 ---
+aliases:
+- /25abrilsempre/so-se-estanca-na-torrente/
 title: "Só se estanca na torrente"
 date: 2021-04-25
 ---

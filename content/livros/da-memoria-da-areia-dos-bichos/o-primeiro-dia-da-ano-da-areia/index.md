@@ -1,4 +1,6 @@
 ---
+aliases:
+- /da-memoria-da-areia-dos-bichos/o-primeiro-dia-da-ano-da-areia/
 title: "O Primeiro Dia da Ano da Areia"
 date: 2024-02-04
 ---

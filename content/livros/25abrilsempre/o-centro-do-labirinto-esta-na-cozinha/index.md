@@ -1,4 +1,6 @@
 ---
+aliases:
+- /25abrilsempre/o-centro-do-labirinto-esta-na-cozinha/
 title: "O centro do labirinto está na cozinha"
 date: 2019-11-30
 ---

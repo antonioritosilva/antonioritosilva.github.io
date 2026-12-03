@@ -1,4 +1,6 @@
 ---
+aliases:
+- /25abrilsempre/mouco-segundo-armindo-por-umbertsetentaoito/
 title: "Mouco segundo Armindo, por umbertsetentaoito"
 date: 2019-03-24
 ---

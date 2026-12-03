@@ -1,4 +1,6 @@
 ---
+aliases:
+- /25abrilsempre/gravidade-goncalo/
 title: "Gravidade – Gonçalo"
 date: 2016-08-23
 ---

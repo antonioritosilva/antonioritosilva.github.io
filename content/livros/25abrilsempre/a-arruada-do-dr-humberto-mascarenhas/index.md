@@ -1,4 +1,6 @@
 ---
+aliases:
+- /25abrilsempre/a-arruada-do-dr-humberto-mascarenhas/
 title: "A arruada do Dr. Humberto Mascarenhas"
 date: 2019-05-26
 ---

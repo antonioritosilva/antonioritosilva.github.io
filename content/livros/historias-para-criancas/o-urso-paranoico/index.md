@@ -1,4 +1,6 @@
 ---
+aliases:
+- /historias-para-criancas/o-urso-paranoico/
 title: "O Urso Paranóico"
 date: 2026-05-09
 ---

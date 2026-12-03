@@ -1,4 +1,6 @@
 ---
+aliases:
+- /cancoes-da-inocencia/bailado-do-deuses/
 title: "Bailado dos Deuses"
 date: 2022-12-25
 ---

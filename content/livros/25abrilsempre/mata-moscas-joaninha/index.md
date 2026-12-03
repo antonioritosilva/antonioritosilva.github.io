@@ -1,4 +1,6 @@
 ---
+aliases:
+- /25abrilsempre/mata-moscas-joaninha/
 title: "Mata-moscas – Joaninha"
 date: 2016-10-09
 ---

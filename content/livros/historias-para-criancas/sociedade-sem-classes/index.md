@@ -1,4 +1,6 @@
 ---
+aliases:
+- /historias-para-criancas/sociedade-sem-classes/
 title: "Sociedade Sem Classes"
 date: 2023-11-26
 ---

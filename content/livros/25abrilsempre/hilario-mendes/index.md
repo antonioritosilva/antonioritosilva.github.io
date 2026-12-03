@@ -1,4 +1,6 @@
 ---
+aliases:
+- /25abrilsempre/hilario-mendes/
 title: "Hilário Mendes"
 date: 2022-09-10
 ---

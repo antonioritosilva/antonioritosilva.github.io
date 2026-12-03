@@ -1,4 +1,6 @@
 ---
+aliases:
+- /cancoes-da-inocencia/opsinas-e-outras-proteinas/
 title: "opsinas e outras proteínas"
 date: 2023-06-03
 ---

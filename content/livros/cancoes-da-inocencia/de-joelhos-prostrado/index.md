@@ -1,4 +1,6 @@
 ---
+aliases:
+- /cancoes-da-inocencia/de-joelhos-prostrado/
 title: "De Joelhos Prostrado"
 date: 2023-03-05
 ---

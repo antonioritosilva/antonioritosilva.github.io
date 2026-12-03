@@ -1,4 +1,6 @@
 ---
+aliases:
+- /historias-para-criancas/o-homem-que-vivia-com-duas-formigas/
 title: "O Homem que Vivia com Duas Formigas"
 date: 2023-02-12
 ---

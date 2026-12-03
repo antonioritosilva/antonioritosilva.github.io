@@ -1,4 +1,6 @@
 ---
+aliases:
+- /25abrilsempre/nadinha/
 title: "Nadinha"
 date: 2020-06-29
 ---

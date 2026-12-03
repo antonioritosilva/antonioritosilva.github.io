@@ -1,4 +1,6 @@
 ---
+aliases:
+- /25abrilsempre/nona-licao-o-sentido-da-vida/
 title: "Nona Lição – O sentido da vida"
 date: 2018-08-13
 ---

@@ -1,4 +1,6 @@
 ---
+aliases:
+- /25abrilsempre/cuscovihoes/
 title: "Cuscovihões"
 date: 2021-11-06
 ---

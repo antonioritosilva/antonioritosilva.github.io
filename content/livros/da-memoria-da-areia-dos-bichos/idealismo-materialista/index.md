@@ -1,4 +1,6 @@
 ---
+aliases:
+- /da-memoria-da-areia-dos-bichos/idealismo-materialista/
 title: "Idealismo Materialista"
 date: 2024-02-04
 ---

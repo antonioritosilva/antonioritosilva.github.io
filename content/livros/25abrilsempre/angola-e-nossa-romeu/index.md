@@ -1,4 +1,6 @@
 ---
+aliases:
+- /25abrilsempre/angola-e-nossa-romeu/
 title: "Angola é nossa – Romeu"
 date: 2018-05-20
 ---

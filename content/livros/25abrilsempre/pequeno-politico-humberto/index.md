@@ -1,4 +1,6 @@
 ---
+aliases:
+- /25abrilsempre/pequeno-politico-humberto/
 title: "Pequeno político – Humberto"
 date: 2016-08-09
 ---

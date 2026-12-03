@@ -1,4 +1,6 @@
 ---
+aliases:
+- /historias-para-criancas/o-burro-castanho/
 title: "O Burro Castanho"
 date: 2023-05-14
 ---

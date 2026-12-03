@@ -1,4 +1,6 @@
 ---
+aliases:
+- /25abrilsempre/perante-a-esfinge/
 title: "Perante a esfinge"
 date: 2019-02-10
 ---

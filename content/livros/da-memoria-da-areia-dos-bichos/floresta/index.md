@@ -1,4 +1,6 @@
 ---
+aliases:
+- /da-memoria-da-areia-dos-bichos/floresta/
 title: "Floresta"
 date: 2024-02-04
 ---

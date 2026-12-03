@@ -1,4 +1,6 @@
 ---
+aliases:
+- /25abrilsempre/quarto/
 title: "Quarto"
 date: 2018-08-30
 ---

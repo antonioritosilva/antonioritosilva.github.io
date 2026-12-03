@@ -1,4 +1,6 @@
 ---
+aliases:
+- /da-memoria-da-areia-dos-bichos/o-do-desassossego/
 title: "O do Desassossego"
 date: 2024-02-04
 ---

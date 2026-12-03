@@ -1,4 +1,6 @@
 ---
+aliases:
+- /25abrilsempre/selva-madalena/
 title: "Selva – Madalena"
 date: 2017-07-09
 ---
