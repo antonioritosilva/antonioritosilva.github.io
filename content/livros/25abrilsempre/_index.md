@@ -1,6 +1,8 @@
 ---
 title: "25 de abril sempre"
 date: 2024-02-03
+aliases:
+  - /25abrilsempre/
 ---
 
 [![](images/8190UE3uz3L._SL1499_.jpg)](https://www.amazon.es/-/pt/dp/B0CTC9DW1H)

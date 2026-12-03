@@ -97,3 +97,31 @@ h1, h2, h3, h4, .menu__link {
 .content blockquote p:last-child {
   margin-bottom: 0;
 }
+
+.post__parent {
+  margin-bottom: 0.65rem;
+}
+
+.post__parent a {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.35rem;
+  font-family: 'Montserrat', -apple-system, sans-serif;
+  font-size: 0.85rem;
+  font-weight: 700;
+  color: #686868;
+  text-decoration: none;
+  transition: color 0.15s ease;
+}
+
+.post__parent a:hover {
+  color: #007acc;
+}
+
+.post__parent-icon {
+  transition: transform 0.15s ease;
+}
+
+.post__parent a:hover .post__parent-icon {
+  transform: translateX(-3px);
+}

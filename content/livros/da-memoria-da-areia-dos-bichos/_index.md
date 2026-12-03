@@ -1,6 +1,8 @@
 ---
 title: "da Memória da Areia dos Bichos"
 date: 2024-02-04
+aliases:
+- /da-memoria-da-areia-dos-bichos/
 ---
 
 [![](images/Screenshot-2024-02-04-at-08.58.26.png)](https://www.amazon.es/-/pt/dp/1512025380)

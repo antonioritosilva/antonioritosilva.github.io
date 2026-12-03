@@ -1,6 +1,8 @@
 ---
 title: "O Amor é um Mistério de Eufrates 3200 A.C."
 date: 2026-04-05
+aliases:
+  - /o-amor-e-um-misterio-de-eufrates-3200-a-c/
 ---
 
 [![](images/capa-amor.jpg)](https://www.amazon.es/-/pt/dp/B0GVSK5RW2)
